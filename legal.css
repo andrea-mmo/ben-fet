@@ -1,0 +1,27 @@
+/* Estilo de las páginas legales, con los mismos colores y letras que la web */
+:root{--cream:#f6f1e7;--paper:#fbf8f1;--forest:#1f3d2b;--leaf:#4f7a52;--ink:#22302a;--muted:#6a766e;--line:#e2dccd}
+*{box-sizing:border-box;margin:0}
+body{font-family:"DM Sans",system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.7}
+a{color:inherit}
+.wrap{max-width:780px;margin:0 auto;padding:0 26px}
+header{border-bottom:1px solid var(--line)}
+header .wrap{max-width:1120px;display:flex;justify-content:space-between;align-items:center;padding:22px 26px}
+.logo{font-family:Fraunces,Georgia,serif;font-size:24px;display:flex;gap:8px;align-items:center;text-decoration:none}
+.logo img{height:32px;width:auto}
+.volver{font-size:15px;font-weight:500;text-decoration:none;border-bottom:1px solid var(--forest)}
+main{padding:64px 0 90px}
+h1,h2{font-family:Fraunces,Georgia,serif;font-weight:500;letter-spacing:-.015em;line-height:1.15}
+h1{font-size:clamp(34px,5vw,50px);margin-bottom:10px}
+.fecha{color:var(--muted);font-size:14px;margin-bottom:40px}
+h2{font-size:24px;margin:40px 0 12px}
+p,li{color:#3b4741;margin-bottom:12px}
+ul{padding-left:22px;margin-bottom:12px}
+table{width:100%;border-collapse:collapse;margin:8px 0 16px;font-size:15px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;width:38%}
+.tbd{background:#fbe7a1;color:#6b4a00;border-radius:4px;padding:0 5px;font-weight:500;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+footer{border-top:1px solid var(--line);padding:26px 0;font-size:14px;color:var(--muted)}
+footer .wrap{max-width:1120px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+footer nav{display:flex;gap:18px}
+footer a{text-decoration:none}
+footer a:hover,footer a[aria-current]{text-decoration:underline}
