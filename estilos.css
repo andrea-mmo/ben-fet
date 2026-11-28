@@ -368,7 +368,7 @@ input:focus-visible,textarea:focus-visible,select:focus-visible{border-bottom-wi
   .hero p{font-size:16px}
   .art{aspect-ratio:16/11;border-radius:160px 160px 20px 20px}
   .art>svg:first-child{clip-path:inset(0 round 160px 160px 20px 20px)}
-  .sello{width:26%;top:30%}
+  .sello{width:24%;left:76%;top:50%}
   .confianza ul{grid-template-columns:1fr 1fr;gap:16px 12px;padding:20px 0}
   .confianza li{flex-direction:column;align-items:flex-start;gap:8px}
   .confianza .bola{width:38px;height:38px}
