@@ -261,11 +261,12 @@
     <details><summary>¿Cuánto tardáis en responder?</summary><p><span class="tbd">Respuesta pendiente</span></p></details>
     <details><summary>¿Lleváis vosotros los productos y el material?</summary><p><span class="tbd">Respuesta pendiente</span></p></details>
     <details><summary>¿Hay permanencia o puedo cancelar cuando quiera?</summary><p><span class="tbd">Respuesta pendiente</span></p></details>
-    <details><summary>¿Qué pasa si no quedo contento?</summary><p><span class="tbd">Respuesta pendiente</span></p></details>
-    <details><summary>¿Cómo puedo pagar? ¿Hacéis factura?</summary><p><span class="tbd">Respuesta pendiente</span></p></details>
-    <details><summary>¿Y si la persona que viene a casa no puede venir un día?</summary><p>Te mandamos a otra persona del equipo lo antes posible, para que no te quedes sin servicio.</p></details>
-    <details><summary>¿Qué es la limpieza por ozono?</summary><p>Es un tratamiento que elimina bacterias, virus, hongos y malos olores (tabaco, mascotas, humedad…). El ozono se aplica por nebulización y, al terminar, se transforma en oxígeno, así que no deja residuos. <a class="link" href="#ozono">Más información</a></p></details>
+    <details class="extra"><summary>¿Qué pasa si no quedo contento?</summary><p><span class="tbd">Respuesta pendiente</span></p></details>
+    <details class="extra"><summary>¿Cómo puedo pagar? ¿Hacéis factura?</summary><p><span class="tbd">Respuesta pendiente</span></p></details>
+    <details class="extra"><summary>¿Y si la persona que viene a casa no puede venir un día?</summary><p>Te mandamos a otra persona del equipo lo antes posible, para que no te quedes sin servicio.</p></details>
+    <details class="extra"><summary>¿Qué es la limpieza por ozono?</summary><p>Es un tratamiento que elimina bacterias, virus, hongos y malos olores (tabaco, mascotas, humedad…). El ozono se aplica por nebulización y, al terminar, se transforma en oxígeno, así que no deja residuos. <a class="link" href="#ozono">Más información</a></p></details>
   </div>
+  <div class="faq-mas"><button type="button" class="btn alt" id="faq-mas" aria-expanded="false">Ver más preguntas</button></div>
 </div></section>
 
 <section class="alt" id="contacto"><div class="wrap contacto">
@@ -293,15 +294,16 @@
       <label class="campo"><span>Email</span><input type="email" name="email" autocomplete="email"></label>
     </div>
     <div class="two">
-      <label class="campo"><span>Código postal</span><input name="codigo_postal" autocomplete="postal-code" inputmode="numeric"></label>
-      <label class="campo"><span>Servicio</span><select name="servicio" aria-label="Servicio"><option value="">Elige un servicio</option>
-        <optgroup label="En casa"><option>Limpieza del hogar</option><option>Servicio doméstico</option><option>Pisos turísticos</option><option>Limpieza por ozono</option></optgroup>
-        <optgroup label="Empresas y comunidades"><option>Oficinas y locales</option><option>Comunidades y parkings</option><option>Cocinas de restaurantes</option><option>Cristales</option><option>Conserjería</option></optgroup>
-        <optgroup label="Trabajos especiales"><option>Pulido de suelos</option><option>Piscinas</option><option>Fachadas con grúa</option><option>Reparaciones y fontanería</option></optgroup>
-        <option>Otro</option>
-      </select></label>
+      <label class="campo"><span>C. postal</span><input name="codigo_postal" autocomplete="postal-code" inputmode="numeric"></label>
+      <div class="campo"><span id="lbl-servicio">Servicio</span>
+        <div class="selector">
+          <input type="hidden" name="servicio" value="">
+          <button type="button" class="selector-btn" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="lbl-servicio sel-texto"><span id="sel-texto">Elegir…</span></button>
+          <ul class="selector-lista" role="listbox" aria-labelledby="lbl-servicio" tabindex="-1" hidden><li class="sel-grupo" role="presentation">En casa</li><li role="option" data-v="Limpieza del hogar" aria-selected="false">Limpieza del hogar</li><li role="option" data-v="Servicio doméstico" aria-selected="false">Servicio doméstico</li><li role="option" data-v="Pisos turísticos" aria-selected="false">Pisos turísticos</li><li role="option" data-v="Limpieza por ozono" aria-selected="false">Limpieza por ozono</li><li class="sel-grupo" role="presentation">Empresas y comunidades</li><li role="option" data-v="Oficinas y locales" aria-selected="false">Oficinas y locales</li><li role="option" data-v="Comunidades y parkings" aria-selected="false">Comunidades y parkings</li><li role="option" data-v="Cocinas de restaurantes" aria-selected="false">Cocinas de restaurantes</li><li role="option" data-v="Cristales" aria-selected="false">Cristales</li><li role="option" data-v="Conserjería" aria-selected="false">Conserjería</li><li class="sel-grupo" role="presentation">Trabajos especiales</li><li role="option" data-v="Pulido de suelos" aria-selected="false">Pulido de suelos</li><li role="option" data-v="Piscinas" aria-selected="false">Piscinas</li><li role="option" data-v="Fachadas con grúa" aria-selected="false">Fachadas con grúa</li><li role="option" data-v="Reparaciones y fontanería" aria-selected="false">Reparaciones y fontanería</li><li role="option" data-v="Otro" aria-selected="false">Otro</li></ul>
+        </div>
+      </div>
     </div>
-    <label class="campo"><span>Mensaje *</span><textarea name="mensaje" rows="4" placeholder="Por ejemplo: limpieza semanal de un piso de 90 m²" required></textarea></label>
+    <label class="campo"><span>Mensaje *</span><textarea name="mensaje" rows="3" placeholder="Por ejemplo: limpieza semanal de un piso de 90 m²" required></textarea></label>
     <label class="check"><input type="checkbox" name="privacidad" required> <span>He leído y acepto la <a href="privacidad.html" target="_blank">política de privacidad</a>. *</span></label>
     <button class="btn">Enviar solicitud</button>
     <p id="estado" role="status" aria-live="polite"></p>
@@ -327,6 +329,64 @@
 <a class="wa" href="#contacto" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.7 11.7 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></a>
 
 <script>
+// Preguntas: en el móvil se muestran 4 y el resto al pulsar el botón
+const faqMas = document.getElementById('faq-mas');
+faqMas.addEventListener('click', () => {
+  const faq = document.querySelector('.faq'), abierta = faq.classList.toggle('todas');
+  faqMas.textContent = abierta ? 'Ver menos preguntas' : 'Ver más preguntas';
+  faqMas.setAttribute('aria-expanded', abierta);
+});
+
+// Selector de servicio con el estilo de la web (sustituye al desplegable gris del navegador)
+document.querySelectorAll('.selector').forEach(sel => {
+  const btn = sel.querySelector('.selector-btn'), lista = sel.querySelector('.selector-lista'),
+        texto = sel.querySelector('#sel-texto'), campo = sel.querySelector('input'),
+        opciones = [...lista.querySelectorAll('[role=option]')];
+  const abrir = si => { lista.hidden = !si; btn.setAttribute('aria-expanded', si); sel.classList.toggle('abierto', si);
+    if (si) { const o = opciones.find(o => o.getAttribute('aria-selected') === 'true');
+      lista.scrollTop = o ? o.offsetTop - 40 : 0; (o || opciones[0]).focus({ preventScroll: true }); } };
+  const elegir = o => { opciones.forEach(x => x.setAttribute('aria-selected', x === o)); campo.value = o.dataset.v;
+    texto.textContent = o.dataset.v; sel.classList.add('elegido'); abrir(false); btn.focus(); };
+  opciones.forEach(o => { o.tabIndex = -1; o.addEventListener('click', () => elegir(o)); });
+  btn.addEventListener('click', () => abrir(lista.hidden));
+  btn.addEventListener('keydown', e => { if (e.key === 'ArrowDown') { e.preventDefault(); abrir(true); } });
+  lista.addEventListener('keydown', e => {
+    const i = opciones.indexOf(document.activeElement);
+    if (e.key === 'ArrowDown') { e.preventDefault(); opciones[Math.min(i + 1, opciones.length - 1)].focus({ preventScroll: false }); }
+    else if (e.key === 'ArrowUp') { e.preventDefault(); opciones[Math.max(i - 1, 0)].focus(); }
+    else if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); if (i > -1) elegir(opciones[i]); }
+    else if (e.key === 'Escape' || e.key === 'Tab') { abrir(false); if (e.key === 'Escape') btn.focus(); }
+  });
+  document.addEventListener('click', e => { if (!sel.contains(e.target)) abrir(false); });
+  sel.closest('form').addEventListener('reset', () => { campo.value = ''; texto.textContent = 'Elegir…';
+    sel.classList.remove('elegido'); opciones.forEach(x => x.setAttribute('aria-selected', 'false')); });
+});
+
+// Carruseles del móvil (fotos y reseñas): avanzan solos, con puntos para saber dónde estás
+document.querySelectorAll('.fotos, .revs').forEach((car, n) => {
+  const items = [...car.children], puntos = document.createElement('div');
+  puntos.className = 'puntos'; puntos.setAttribute('aria-hidden', 'true');
+  items.forEach((_, i) => { const p = document.createElement('button'); p.type = 'button'; p.tabIndex = -1;
+    p.addEventListener('click', () => ir(i)); puntos.appendChild(p); });
+  car.after(puntos);
+  const esCarrusel = () => car.scrollWidth > car.clientWidth + 5;
+  const actual = () => { let m = 0, d = Infinity; items.forEach((it, i) => { const x = Math.abs(it.offsetLeft - car.offsetLeft - car.scrollLeft - 26); if (x < d) { d = x; m = i; } }); return m; };
+  const marcar = () => [...puntos.children].forEach((p, i) => p.classList.toggle('on', i === actual()));
+  const ir = i => car.scrollTo({ left: items[i].offsetLeft - car.offsetLeft - 26, behavior: 'smooth' });
+  let pausa = false, t;
+  const parar = () => { pausa = true; clearTimeout(t); t = setTimeout(() => pausa = false, 8000); };
+  ['touchstart', 'pointerdown', 'wheel'].forEach(ev => car.addEventListener(ev, parar, { passive: true }));
+  car.addEventListener('scroll', () => requestAnimationFrame(marcar), { passive: true });
+  marcar();
+  // solo se mueve si está a la vista, y cada carrusel a destiempo del otro
+  let visible = false;
+  new IntersectionObserver(([e]) => visible = e.intersectionRatio > 0.6, { threshold: [0, 0.6, 1] }).observe(car);
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches)
+    setTimeout(() => setInterval(() => {
+      if (visible && !pausa && esCarrusel() && !document.hidden) ir((actual() + 1) % items.length);
+    }, 4000), n * 2000);
+});
+
 // Formulario: se conecta con Formspree (https://formspree.io). Cuando tengamos el correo
 // de la empresa, se crea el formulario allí y se pega aquí su dirección (https://formspree.io/f/xxxxxxx).
 const FORM_ENDPOINT = '';
