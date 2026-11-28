@@ -236,35 +236,41 @@
 </div></section>
 
 <section class="alt" id="contacto"><div class="wrap contacto">
-  <div>
+  <div class="contacto-info">
     <span class="eyebrow">Contacto</span>
     <h2>Pide tu presupuesto</h2>
-    <p>Cuéntanos qué necesitas y te respondemos en <span class="tbd">plazo</span>.</p>
-    <ul class="datos">
-      <li><span>Teléfono</span><span><a href="tel:+34964826287">964 826 287</a><br><a href="tel:+34618259219">618 259 219</a> · <a href="tel:+34660904485">660 904 485</a></span></li>
-      <li><span>WhatsApp</span><span class="tbd">¿qué móvil?</span></li>
-      <li><span>Correo</span><span class="tbd">¿cuál de los dos?</span></li>
-      <li><span>Horario</span><span class="tbd">horario</span></li>
-      <li><span>Redes</span><span><a href="https://www.facebook.com/limpiezasbenfetbenicarlo/" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.linkedin.com/company/limpiezas-ben-fet/" target="_blank" rel="noopener">LinkedIn</a></span></li>
+    <p>Cuéntanos qué necesitas y te respondemos en <span class="tbd">plazo</span>, sin compromiso.</p>
+    <ul class="canales">
+      <li><span class="bola"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-3 2a12 12 0 006 6l2-3 5 2v4a2 2 0 01-2 2A18 18 0 013 5a2 2 0 012-2z"/></svg></span><span><small>Teléfono</small><a href="tel:+34964826287">964 826 287</a><em><a href="tel:+34618259219">618 259 219</a> · <a href="tel:+34660904485">660 904 485</a></em></span></li>
+      <!-- PENDIENTE: número de WhatsApp en wa.me/34… -->
+      <li><span class="bola"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1112 20a8 8 0 01-4-1z"/><path d="M9 9c0 3 3 6 6 6l1-1.5-2-1-1 .8a4 4 0 01-2.3-2.3l.8-1-1-2z"/></svg></span><span><small>WhatsApp</small><span class="tbd">¿qué móvil?</span></span></li>
+      <li><span class="bola"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><span><small>Correo</small><span class="tbd">¿cuál de los dos?</span></span></li>
+      <li><span class="bola"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span><small>Horario</small><span class="tbd">horario</span></span></li>
     </ul>
-    <!-- PENDIENTE: número de WhatsApp en wa.me/34… -->
-    <div class="cta"><a class="btn" href="tel:+34964826287">Llamar</a><a class="btn alt" href="#">WhatsApp</a></div>
+    <p class="redes-c">Síguenos en <a class="link" href="https://www.facebook.com/limpiezasbenfetbenicarlo/" target="_blank" rel="noopener">Facebook</a> y <a class="link" href="https://www.linkedin.com/company/limpiezas-ben-fet/" target="_blank" rel="noopener">LinkedIn</a></p>
   </div>
-  <form id="form" novalidate>
+  <form id="form" class="tarjeta-form" novalidate>
+    <h3>Cuéntanos qué necesitas</h3>
+    <p class="sub">Te contestamos con un presupuesto sin compromiso.</p>
     <input type="hidden" name="_subject" value="Nueva solicitud desde la web">
     <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
-    <input name="nombre" placeholder="Tu nombre *" autocomplete="name" required>
-    <div class="two"><input type="tel" name="telefono" placeholder="Teléfono *" autocomplete="tel" required><input type="email" name="email" placeholder="Email" autocomplete="email"></div>
-    <div class="two"><input name="codigo_postal" placeholder="Código postal" autocomplete="postal-code" inputmode="numeric">
-      <select name="servicio" aria-label="Servicio"><option value="">¿Qué servicio necesitas?</option>
+    <label class="campo"><span>Nombre *</span><input name="nombre" autocomplete="name" required></label>
+    <div class="two">
+      <label class="campo"><span>Teléfono *</span><input type="tel" name="telefono" autocomplete="tel" required></label>
+      <label class="campo"><span>Email</span><input type="email" name="email" autocomplete="email"></label>
+    </div>
+    <div class="two">
+      <label class="campo"><span>Código postal</span><input name="codigo_postal" autocomplete="postal-code" inputmode="numeric"></label>
+      <label class="campo"><span>Servicio</span><select name="servicio" aria-label="Servicio"><option value="">Elige un servicio</option>
         <optgroup label="En casa"><option>Limpieza del hogar</option><option>Servicio doméstico</option><option>Pisos turísticos</option><option>Limpieza por ozono</option></optgroup>
         <optgroup label="Empresas y comunidades"><option>Oficinas y locales</option><option>Comunidades y parkings</option><option>Cocinas de restaurantes</option><option>Cristales</option><option>Conserjería</option></optgroup>
         <optgroup label="Trabajos especiales"><option>Pulido de suelos</option><option>Piscinas</option><option>Fachadas con grúa</option><option>Reparaciones y fontanería</option></optgroup>
         <option>Otro</option>
-      </select></div>
-    <textarea name="mensaje" rows="4" placeholder="Cuéntanos qué necesitas *" required></textarea>
+      </select></label>
+    </div>
+    <label class="campo"><span>Mensaje *</span><textarea name="mensaje" rows="4" placeholder="Por ejemplo: limpieza semanal de un piso de 90 m²" required></textarea></label>
     <label class="check"><input type="checkbox" name="privacidad" required> <span>He leído y acepto la <a href="privacidad.html" target="_blank">política de privacidad</a>. *</span></label>
-    <button class="btn">Enviar mensaje</button>
+    <button class="btn">Enviar solicitud</button>
     <p id="estado" role="status" aria-live="polite"></p>
   </form>
 </div></section>
@@ -307,7 +313,7 @@ form.addEventListener('submit', async e => {
     form.reset(); aviso('¡Gracias! Hemos recibido tu mensaje y te contestaremos pronto.', 'ok');
   } catch {
     aviso('No se ha podido enviar. Inténtalo de nuevo o llámanos por teléfono.', 'err');
-  } finally { boton.disabled = false; boton.textContent = 'Enviar mensaje'; }
+  } finally { boton.disabled = false; boton.textContent = 'Enviar solicitud'; }
 });
 </script>
 <script src="menu.js"></script>

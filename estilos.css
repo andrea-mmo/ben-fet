@@ -300,3 +300,28 @@ input:focus-visible,textarea:focus-visible,select:focus-visible{border-bottom-wi
 @media(max-width:1000px){.confianza ul{display:grid;grid-template-columns:1fr 1fr;gap:20px 24px}.confianza .sep{display:none}}
 @media(max-width:860px){.mosaico{grid-template-columns:1fr 1fr}.qs{grid-template-columns:1fr;gap:36px}.qs .foto .chapa{left:12px}.pasos{grid-template-columns:1fr 1fr;row-gap:36px}.paso:after{display:none}}
 @media(max-width:560px){.tel-cab{display:none}.confianza ul{grid-template-columns:1fr;gap:16px}.qs .checks{grid-template-columns:1fr}.mosaico{grid-template-columns:1fr}}
+
+/* Contacto: canales con icono y formulario en tarjeta */
+.contacto{align-items:center}
+.contacto-info h2{margin:12px 0 14px}
+.canales{display:grid;gap:14px;margin-top:30px}
+.canales li{display:flex;gap:16px;align-items:center;background:var(--cream);border:1px solid var(--line);border-radius:16px;padding:14px 18px}
+.canales .bola{width:46px;height:46px;border-radius:50%;background:var(--forest);color:var(--cream);display:grid;place-items:center;flex:none}
+.canales small{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.canales a{font-weight:600;font-size:17px;color:var(--ink)}
+.canales a:hover{color:var(--leaf-text)}
+.canales em{display:block;font-style:normal;font-size:14px;color:var(--muted)}
+.canales em a{font-size:14px;font-weight:500;color:var(--muted)}
+.canales .tbd{display:inline-block;margin-top:3px}
+.redes-c{margin-top:22px;font-size:15px}
+.tarjeta-form{background:#fff;border:1px solid var(--line);border-radius:24px;padding:36px;box-shadow:0 30px 60px -40px rgba(34,48,42,.45);gap:16px}
+.tarjeta-form h3{font-size:26px}
+.tarjeta-form .sub{color:var(--muted);margin-top:-8px;margin-bottom:4px;font-size:15px}
+.campo{display:grid;gap:6px}
+.campo>span{font-size:13px;font-weight:600;color:var(--ink)}
+.tarjeta-form input:not([type=checkbox]),.tarjeta-form select,.tarjeta-form textarea{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:13px 14px;font-size:15px;transition:border-color .15s,box-shadow .15s}
+.tarjeta-form input:not([type=checkbox]):focus,.tarjeta-form select:focus,.tarjeta-form textarea:focus{outline:0;border-color:var(--leaf);box-shadow:0 0 0 3px rgba(79,122,82,.15);border-bottom-width:1px}
+.tarjeta-form textarea{resize:vertical;min-height:110px}
+.tarjeta-form .btn{width:100%;text-align:center;padding:16px;margin-top:4px}
+.tarjeta-form .check{margin-top:0}
+@media(max-width:560px){.tarjeta-form{padding:24px}}
