@@ -367,10 +367,12 @@ input:focus-visible,textarea:focus-visible,select:focus-visible{border-bottom-wi
   .hero{padding-top:20px;padding-bottom:44px;gap:28px}
   .hero p{font-size:16px}
   .art{width:70%;max-width:260px;justify-self:center}
-  .confianza ul{grid-template-columns:1fr 1fr;gap:16px 12px;padding:20px 0}
-  .confianza li{flex-direction:column;align-items:flex-start;gap:8px}
+  .confianza ul{grid-template-columns:1fr;gap:0;padding:8px 0}
+  .confianza li{flex-direction:row;align-items:center;gap:14px;padding:12px 0;border-bottom:1px solid rgba(201,216,192,.18)}
+  .confianza li:last-child{border-bottom:0}
   .confianza .bola{width:38px;height:38px}
-  .confianza b{font-size:14px}.confianza small{font-size:12px;line-height:1.3;display:block}
+  .confianza .bola svg{width:20px;height:20px}
+  .confianza b{font-size:15px}.confianza small{font-size:13px;line-height:1.3;display:block}
   .qs{gap:24px}
   .qs .foto{aspect-ratio:16/9}
   .qs .foto .chapa{padding:10px 14px}.qs .foto .chapa b{font-size:24px}
