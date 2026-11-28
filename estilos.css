@@ -534,3 +534,8 @@ body.sheet-abierto .menu-fondo{z-index:65}
 
 /* Portada en el móvil: alineada a la izquierda, como el resto de la web */
 @media(max-width:560px){.hero h1{text-wrap:balance}}
+
+/* Tarjetas de servicio: flecha junto al nombre y sombra suave, para que se vea que se pueden pulsar */
+.tile{box-shadow:0 6px 16px -10px rgba(34,48,42,.28)}
+.tile h3:after{content:"\00a0›";display:inline;color:var(--leaf);font-weight:600;transition:transform .2s}
+.tile:hover h3:after{color:var(--forest)}
