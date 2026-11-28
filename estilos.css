@@ -337,3 +337,5 @@ input:focus-visible,textarea:focus-visible,select:focus-visible{border-bottom-wi
 .mapa-tarjeta{background:#fff;border:1px solid var(--line);border-radius:24px;padding:10px;box-shadow:0 30px 60px -40px rgba(34,48,42,.45);display:flex;min-height:420px}
 .mapa-tarjeta .mapa{flex:1;width:100%;height:auto;aspect-ratio:auto;border:0;border-radius:16px}
 @media(max-width:860px){.mapa-tarjeta{min-height:320px}}
+
+.pie-horario{margin:0 0 8px;line-height:1.5;font-size:14px}
