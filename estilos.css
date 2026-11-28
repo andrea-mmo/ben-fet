@@ -532,3 +532,5 @@ body.sheet-abierto .menu-fondo{z-index:65}
   .ozono-mas{margin-top:12px;font-size:14px}
 }
 
+/* Portada en el móvil: alineada a la izquierda, como el resto de la web */
+@media(max-width:560px){.hero h1{text-wrap:balance}}
