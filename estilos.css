@@ -535,7 +535,8 @@ body.sheet-abierto .menu-fondo{z-index:65}
 /* Portada en el móvil: alineada a la izquierda, como el resto de la web */
 @media(max-width:560px){.hero h1{text-wrap:balance}}
 
-/* Tarjetas de servicio: flecha junto al nombre y sombra suave, para que se vea que se pueden pulsar */
+/* Tarjetas de servicio: botón de flecha abajo y sombra suave, para que se vea que se pueden pulsar */
 .tile{box-shadow:0 6px 16px -10px rgba(34,48,42,.28)}
-.tile h3:after{content:"\00a0›";display:inline;color:var(--leaf);font-weight:600;transition:transform .2s}
-.tile:hover h3:after{color:var(--forest)}
+.tile:after{content:"";order:99;margin-top:auto;align-self:flex-start;flex:none;width:30px;height:30px;border-radius:50%;border:1px solid var(--line);background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231f3d2b' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14M13 6l6 6-6 6'/%3E%3C/svg%3E") center/14px no-repeat;transition:background-color .2s,border-color .2s,transform .2s}
+.tile:hover:after{background-color:var(--sage);border-color:var(--sage);transform:translateX(3px)}
+@media(max-width:560px){.tile:after{align-self:center;width:26px;height:26px;background-size:12px;margin-top:auto}}
