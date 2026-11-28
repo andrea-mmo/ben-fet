@@ -504,3 +504,15 @@ body.sheet-abierto .menu-fondo{z-index:65}
   .franja .cta,.banda .cta{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0}
   .franja .cta .btn,.banda .cta .btn{text-align:center;padding:14px 8px;font-size:15px}
 }
+
+/* Cabecera más compacta en el móvil */
+@media(max-width:560px){
+  .cabecera-fija nav{padding:10px 0}
+  .logo{font-size:21px;gap:7px}
+  .logo img{height:28px;width:auto}
+  header .acciones .btn{padding:9px 15px;font-size:14px}
+  .burger{width:40px;height:40px}
+  .burger span,.burger span:before,.burger span:after{width:16px}
+  .burger span:before{top:-5px}.burger span:after{top:5px}
+  .menu{padding-top:2px}
+}
