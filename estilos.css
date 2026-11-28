@@ -385,12 +385,15 @@ input:focus-visible,textarea:focus-visible,select:focus-visible{border-bottom-wi
   .hero{padding-top:20px;padding-bottom:44px;gap:28px}
   .hero p{font-size:16px}
   .art{width:70%;max-width:260px;justify-self:center}
-  .confianza ul{grid-template-columns:1fr;gap:0;padding:8px 0}
-  .confianza li{flex-direction:row;align-items:center;gap:14px;padding:12px 0;border-bottom:1px solid rgba(201,216,192,.18)}
-  .confianza li:last-child{border-bottom:0}
-  .confianza .bola{width:38px;height:38px}
-  .confianza .bola svg{width:20px;height:20px}
-  .confianza b{font-size:15px}.confianza small{font-size:13px;line-height:1.3;display:block}
+  .confianza ul{grid-template-columns:1fr 1fr;gap:0;padding:6px 0}
+  .confianza li{flex-direction:row;align-items:center;gap:10px;padding:14px 0}
+  /* líneas como en el ordenador: una vertical en el centro y una horizontal entre filas */
+  .confianza li:nth-child(1),.confianza li:nth-child(3){border-bottom:1px solid rgba(201,216,192,.25)}
+  .confianza li:nth-child(1),.confianza li:nth-child(5){border-right:1px solid rgba(201,216,192,.25);padding-right:12px}
+  .confianza li:nth-child(3),.confianza li:nth-child(7){padding-left:14px}
+  .confianza .bola{width:32px;height:32px}
+  .confianza .bola svg{width:17px;height:17px}
+  .confianza b{font-size:13.5px;line-height:1.25}.confianza small{display:none}
   .qs{gap:24px}
   .qs .foto{aspect-ratio:16/9}
   .qs .foto .chapa{display:none}
