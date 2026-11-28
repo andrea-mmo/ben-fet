@@ -213,7 +213,7 @@ input:focus-visible,textarea:focus-visible,select:focus-visible{border-bottom-wi
 .pagina-hero{padding:40px 0 70px;max-width:760px}
 .pagina-hero h1{font-size:clamp(38px,5.2vw,62px);margin:16px 0 20px}
 .pagina-hero p{font-size:18px;color:var(--muted)}
-.dos{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:60px}
 .caja{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:32px}
 .caja h2{font-size:26px;margin-bottom:8px}
 .caja li{padding:14px 0;border-bottom:1px solid var(--line)}
@@ -339,3 +339,22 @@ input:focus-visible,textarea:focus-visible,select:focus-visible{border-bottom-wi
 @media(max-width:860px){.mapa-tarjeta{min-height:320px}}
 
 .pie-horario{margin:0 0 8px;line-height:1.5;font-size:14px}
+
+/* Páginas de servicio: entrada en dos columnas con ficha resumen */
+.pagina-top{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;padding:30px 0 80px}
+.pagina-top .pagina-hero{padding:0;max-width:none}
+.ficha{background:#fff;border:1px solid var(--line);border-radius:24px;padding:30px;box-shadow:0 30px 60px -40px rgba(34,48,42,.45)}
+.ficha-top{display:flex;align-items:center;gap:14px;padding-bottom:20px;border-bottom:1px solid var(--line)}
+.ficha-ico{width:56px;height:56px;border-radius:16px;background:var(--forest);color:var(--cream);display:grid;place-items:center;flex:none}
+.ficha-ico svg{width:28px;height:28px}
+.ficha-top b{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:24px;line-height:1.2}
+.ficha ul{display:grid;gap:0}
+.ficha li{display:flex;gap:14px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line)}
+.ficha .mini{width:40px;height:40px;border-radius:50%;background:var(--cream);color:var(--leaf-text);display:grid;place-items:center;flex:none}
+.ficha .mini svg{width:20px;height:20px}
+.ficha li small,.ficha-tel small{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.ficha li span:last-child{font-weight:500;line-height:1.4}
+.ficha-tel{display:flex;gap:14px;align-items:center;margin-top:18px;background:var(--cream);border-radius:16px;padding:14px 16px;font-weight:600;font-size:18px;color:var(--forest)}
+.ficha-tel:hover{background:var(--sage)}
+.ficha-tel>svg{width:22px;height:22px;flex:none}
+@media(max-width:860px){.pagina-top{grid-template-columns:1fr;gap:36px;padding-bottom:56px}}
