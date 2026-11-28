@@ -8,3 +8,7 @@ burger.addEventListener('click', () => {
 });
 menu.addEventListener('click', e => { if (e.target.closest('a')) cerrarMenu(); });
 document.addEventListener('keydown', e => { if (e.key === 'Escape') cerrarMenu(); });
+
+// Cabecera fija: línea inferior al bajar
+const cabFija = document.querySelector('.cabecera-fija');
+if (cabFija) addEventListener('scroll', () => cabFija.classList.toggle('scroll', scrollY > 10), { passive: true });

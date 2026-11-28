@@ -70,16 +70,17 @@
 <body>
 
 <a class="saltar" href="#contenido">Saltar al contenido</a>
-<header class="wrap cabecera">
+<header class="cabecera-fija"><div class="wrap cabecera">
   <nav aria-label="Principal">
     <a class="logo" href="#"><img src="logo.svg" alt="" width="35" height="34">Ben Fet <small>Multiservicios</small></a>
     <div class="menu" id="menu"><a href="#quienes">Quiénes somos</a><a href="#servicios">Servicios</a><a href="#zona">Zona</a><a href="#preguntas">Preguntas</a><a href="#contacto">Contacto</a></div>
     <div class="acciones">
+      <a class="tel-cab" href="tel:+34964826287"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-3 2a12 12 0 006 6l2-3 5 2v4a2 2 0 01-2 2A18 18 0 013 5a2 2 0 012-2z"/></svg><span>964 826 287</span></a>
       <a class="btn" href="#contacto"><span class="largo">Pedir presupuesto</span><span class="corto">Presupuesto</span></a>
       <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span></span></button>
     </div>
   </nav>
-</header>
+</div></header>
 
 <main id="contenido">
 <div class="wrap hero">
@@ -102,49 +103,42 @@
   </div>
 </div>
 
-<section class="alt" id="quienes"><div class="wrap">
-  <div class="head">
-    <div><span class="eyebrow">Quiénes somos</span><h2>Una empresa de limpieza de Benicarló con más de 10 años de oficio.</h2></div>
-    <div class="texto">
-      <p>Limpiamos casas, oficinas, comunidades, colegios, restaurantes y parkings en Benicarló, en los pueblos de alrededor y en la provincia de Tarragona.</p>
-      <p>Cada equipo trabaja coordinado por un responsable, con maquinaria propia y productos homologados. Escuchamos lo que necesitas y te preparamos un presupuesto a tu medida.</p>
-      <p>Supervisamos cada trabajo, cumplimos con la prevención de riesgos laborales y nos adaptamos rápido cuando surge cualquier imprevisto. <span class="tbd">confirmar</span></p>
-      <p><span class="tbd">Historia: quién fundó la empresa y por qué</span></p>
-    </div>
+<div class="confianza"><div class="wrap"><ul>
+  <li><span class="bola"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M9 14l-2 7 5-3 5 3-2-7"/></svg></span><span><b>+10 años</b><small>de experiencia</small></span></li>
+  <li class="sep" aria-hidden="true"></li>
+  <li><span class="bola"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6 7-12a7 7 0 00-14 0c0 6 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></span><span><b>Benicarló y alrededores</b><small>y provincia de Tarragona</small></span></li>
+  <li class="sep" aria-hidden="true"></li>
+  <li><span class="bola"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 14l2 2 4-4"/></svg></span><span><b>Presupuesto a medida</b><small>sin compromiso</small></span></li>
+  <li class="sep" aria-hidden="true"></li>
+  <li><span class="bola"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c1-3 3-5 6-5s5 2 6 5M15 15c2 0 4 1 5 4"/></svg></span><span><b>Personal cualificado</b><small>y maquinaria propia</small></span></li>
+</ul></div></div>
+
+<section id="quienes"><div class="wrap qs">
+  <div class="foto">Foto del equipo o de un trabajo<div class="chapa"><b>+10</b><span>años limpiando<br>en Benicarló</span></div></div>
+  <div>
+    <span class="eyebrow">Quiénes somos</span>
+    <h2>Una empresa de limpieza de Benicarló con más de 10 años de oficio</h2>
+    <p>Limpiamos casas, oficinas, comunidades, colegios, restaurantes y parkings. Cada equipo trabaja coordinado por un responsable, con maquinaria propia y productos homologados.</p>
+    <ul class="checks"><li>Personal cualificado</li><li>Maquinaria propia</li><li>Productos homologados</li><li>Presupuesto a medida</li></ul>
+    <div class="cta"><a class="btn" href="#contacto">Pedir presupuesto</a></div>
   </div>
-  <ul class="cifras">
-    <li><h3>+10 años</h3><p>de experiencia con particulares y empresas.</p></li>
-    <li><h3>Personal cualificado</h3><p>con experiencia en cada servicio.</p></li>
-    <li><h3>Maquinaria propia</h3><p>y las herramientas para hacerlo bien.</p></li>
-    <li><h3>A tu medida</h3><p>presupuestos según lo que necesitas.</p></li>
-  </ul>
 </div></section>
 
 <section id="servicios"><div class="wrap">
-  <div class="head">
-    <div><span class="eyebrow">Servicios</span><h2>Todo lo que podemos hacer por ti</h2></div>
-    <p>Cuéntanos qué necesitas y te preparamos un presupuesto. <span class="tbd">¿Visita gratis? ¿Precios o solo presupuesto?</span></p>
-  </div>
-  <div class="grupos">
-    <div class="grupo"><h3><a href="servicios-de-limpieza/hogares/">En casa</a></h3><ul>
-      <li><b>Limpieza del hogar</b><span>Limpieza de casas, puntual o periódica.</span></li>
-      <li><b>Servicio doméstico <span class="tbd">por confirmar</span></b><span>Asistentas por horas, internas, externas o matrimonios. Si surge un imprevisto, la sustituimos rápido.</span></li>
-      <li><b>Pisos turísticos</b><span>Limpieza entre huéspedes.</span></li>
-      <li><b>Limpieza por ozono <span class="tbd">por confirmar</span></b><span>Desinfección y eliminación de olores. <a class="link" href="limpieza-por-ozono/">Más información</a></span></li>
-    </ul></div>
-    <div class="grupo"><h3><a href="servicios-de-limpieza/empresas/">Empresas y comunidades</a></h3><ul>
-      <li><b>Oficinas y locales</b><span>Oficinas, colegios y locales: suelos, cristales, espejos y equipos de oficina.</span></li>
-      <li><b>Comunidades y parkings</b><span>Portales, escaleras, zonas comunes y garajes.</span></li>
-      <li><b>Cocinas de restaurantes <span class="tbd">por confirmar</span></b><span>Limpieza a fondo de cocinas y colectividades.</span></li>
-      <li><b>Cristales <span class="tbd">por confirmar</span></b><span>En oficinas, bancos, colegios y casas.</span></li>
-      <li><b>Conserjería <span class="tbd">por confirmar</span></b><span>Para comunidades y empresas.</span></li>
-    </ul></div>
-    <div class="grupo"><h3>Trabajos especiales</h3><ul>
-      <li><b><a href="servicios-de-limpieza/pulido-de-suelos/">Pulido de suelos</a></b><span>Pulido, abrillantado, vitrificado, decapado y sellado. También suelos flotantes y alfombras.</span></li>
-      <li><b>Piscinas</b><span>Mantenimiento de piscinas.</span></li>
-      <li><b>Fachadas con grúa</b><span>Limpieza de fachadas en altura.</span></li>
-      <li><b>Reparaciones y fontanería</b><span>Arreglos del día a día.</span></li>
-    </ul></div>
+  <div class="cab-c"><span class="eyebrow">Servicios</span><h2>Todo lo que podemos hacer por ti</h2><p>Cuéntanos qué necesitas y te preparamos un presupuesto sin compromiso.</p></div>
+  <div class="mosaico">
+    <a class="tile" href="servicios-de-limpieza/hogares/"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span><h3>Limpieza del hogar</h3><p>Puntual o periódica, con la frecuencia que necesites.</p></a>
+    <a class="tile" href="servicios-de-limpieza/hogares/"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg></span><h3>Servicio doméstico</h3><p>Asistentas por horas, internas o externas.</p><span class="tbd">por confirmar</span></a>
+    <a class="tile" href="servicios-de-limpieza/hogares/"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l3 3M15 8l2 2"/></svg></span><h3>Pisos turísticos</h3><p>Limpieza entre huéspedes, a tiempo.</p></a>
+    <a class="tile" href="servicios-de-limpieza/empresas/"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M8 7h2M14 7h2M8 11h2M14 11h2M8 15h2M14 15h2M10 21v-3h4v3"/></svg></span><h3>Oficinas y locales</h3><p>Suelos, cristales, espejos y equipos.</p></a>
+    <a class="tile" href="servicios-de-limpieza/empresas/"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M9 17V7h4a3 3 0 010 6H9"/></svg></span><h3>Comunidades y parkings</h3><p>Portales, escaleras, zonas comunes y garajes.</p></a>
+    <a class="tile" href="servicios-de-limpieza/empresas/"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10h16v3a6 6 0 01-6 6h-4a6 6 0 01-6-6z"/><path d="M2 10h20M9 6c0-1 1-1 1-2M14 6c0-1 1-1 1-2"/></svg></span><h3>Cocinas de restaurantes</h3><p>Limpieza a fondo de cocinas.</p><span class="tbd">por confirmar</span></a>
+    <a class="tile" href="servicios-de-limpieza/empresas/"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M12 3v18M4 12h16M7 8l2-2M15 16l2-2"/></svg></span><h3>Cristales</h3><p>En oficinas, bancos, colegios y casas.</p><span class="tbd">por confirmar</span></a>
+    <a class="tile" href="servicios-de-limpieza/empresas/"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16V11a6 6 0 0112 0v5l2 2H4z"/><path d="M10 21h4"/></svg></span><h3>Conserjería</h3><p>Para comunidades y empresas.</p><span class="tbd">por confirmar</span></a>
+    <a class="tile" href="servicios-de-limpieza/pulido-de-suelos/"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/><path d="M19 15l1 2 2 1-2 1-1 2-1-2-2-1 2-1z"/></svg></span><h3>Pulido de suelos</h3><p>Pulido, abrillantado y vitrificado.</p></a>
+    <div class="tile"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/><path d="M2 15c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/></svg></span><h3>Piscinas</h3><p>Mantenimiento de piscinas.</p></div>
+    <div class="tile"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V8l8-5 8 5v13"/><path d="M9 21v-4h6v4M8 11h2M14 11h2"/></svg></span><h3>Fachadas con grúa</h3><p>Limpieza de fachadas en altura.</p></div>
+    <div class="tile"><span class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 7a4 4 0 015-5l-3 3 1 2 2 1 3-3a4 4 0 01-5 5L8 19a2 2 0 01-3-3z"/></svg></span><h3>Reparaciones</h3><p>Arreglos del día a día y fontanería.</p></div>
   </div>
   <div class="ozono" id="ozono">
     <div>
@@ -161,10 +155,25 @@
   </div>
 </div></section>
 
+<section class="alt" id="como"><div class="wrap">
+  <div class="cab-c"><span class="eyebrow">Cómo trabajamos</span><h2>Así de fácil</h2></div>
+  <div class="pasos">
+    <div class="paso"><span class="ico-p"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-3 2a12 12 0 006 6l2-3 5 2v4a2 2 0 01-2 2A18 18 0 013 5a2 2 0 012-2z"/></svg></span><h3>Nos llamas</h3><p>Por teléfono, WhatsApp o con el formulario.</p></div>
+    <div class="paso"><span class="ico-p"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span><h3>Vamos a verlo</h3><p>Visitamos el sitio para saber qué necesitas.</p></div>
+    <div class="paso"><span class="ico-p"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 14l2 2 4-4"/></svg></span><h3>Te damos presupuesto</h3><p>Ajustado y sin compromiso.</p></div>
+    <div class="paso"><span class="ico-p"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/><path d="M19 15l1 2 2 1-2 1-1 2-1-2-2-1 2-1z"/></svg></span><h3>Limpiamos</h3><p>Con nuestro equipo y maquinaria.</p></div>
+  </div>
+</div></section>
+
+<div class="franja"><div class="wrap">
+  <div><h2>¿Te preparamos un presupuesto?</h2><p>Cuéntanos qué necesitas y te respondemos sin compromiso.</p></div>
+  <div class="cta" style="margin:0"><a class="btn" href="#contacto">Pedir presupuesto</a><a class="btn alt" href="tel:+34964826287">964 826 287</a></div>
+</div></div>
+
 <section class="alt" id="trabajos"><div class="wrap">
-  <div class="head">
+  <div class="cab-sec">
     <div><span class="eyebrow">Nuestro trabajo</span><h2>El antes y el después</h2></div>
-    <p><span class="tbd">Fotos de trabajos reales, o de banco si no tienen</span></p>
+    <div class="cab-p"><p><span class="tbd">Fotos de trabajos reales, o de banco si no tienen</span></p></div>
   </div>
   <div class="fotos">
     <figure><div class="ph">Foto pendiente</div><figcaption>Pulido de suelos</figcaption></figure>
@@ -174,9 +183,9 @@
 </div></section>
 
 <section id="opiniones"><div class="wrap">
-  <div class="head">
+  <div class="cab-sec">
     <div><span class="eyebrow">Opiniones</span><h2>Lo que dicen de nosotros</h2></div>
-    <p>Lo que nos cuentan algunos de nuestros clientes.</p>
+    <div class="cab-p"><p>Lo que nos cuentan algunos de nuestros clientes.</p></div>
   </div>
   <div class="revs">
     <figure class="rev">
@@ -210,8 +219,10 @@
 </div></section>
 
 <section id="preguntas"><div class="wrap">
-  <div class="preg">
-  <div class="head"><span class="eyebrow">Preguntas frecuentes</span><h2>Lo que más nos preguntáis</h2><p>¿No encuentras lo que buscas? Llámanos al <a class="link" href="tel:+34964826287">964 826 287</a> y te lo contamos.</p></div>
+  <div class="cab-sec">
+    <div><span class="eyebrow">Preguntas frecuentes</span><h2>Lo que más nos preguntáis</h2></div>
+    <div class="cab-p"><p>¿No encuentras lo que buscas? Llámanos al <a class="link" href="tel:+34964826287">964 826 287</a> y te lo contamos.</p></div>
+  </div>
   <div class="faq">
     <details><summary>¿La visita y el presupuesto son gratis?</summary><p><span class="tbd">Respuesta pendiente</span></p></details>
     <details><summary>¿Cuánto tardáis en responder?</summary><p><span class="tbd">Respuesta pendiente</span></p></details>
@@ -221,7 +232,6 @@
     <details><summary>¿Cómo puedo pagar? ¿Hacéis factura?</summary><p><span class="tbd">Respuesta pendiente</span></p></details>
     <details><summary>¿Y si la persona que viene a casa no puede venir un día?</summary><p>Te mandamos a otra persona del equipo lo antes posible, para que no te quedes sin servicio.</p></details>
     <details><summary>¿Qué es la limpieza por ozono?</summary><p>Es un tratamiento que elimina bacterias, virus, hongos y malos olores (tabaco, mascotas, humedad…). El ozono se aplica por nebulización y, al terminar, se transforma en oxígeno, así que no deja residuos. <a class="link" href="#ozono">Más información</a></p></details>
-  </div>
   </div>
 </div></section>
 
