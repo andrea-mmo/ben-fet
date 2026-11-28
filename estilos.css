@@ -379,7 +379,7 @@ input:focus-visible,textarea:focus-visible,select:focus-visible{border-bottom-wi
 
 /* Móvil: versión más compacta para no hacer la página eterna */
 @media(max-width:560px){
-  section{padding:52px 0}
+  section{padding:44px 0}
   .head,.cab-sec,.cab-c{margin-bottom:28px}
   h1{font-size:34px;margin:12px 0 14px}
   .hero{padding-top:20px;padding-bottom:44px;gap:28px}
@@ -398,11 +398,12 @@ input:focus-visible,textarea:focus-visible,select:focus-visible{border-bottom-wi
   .qs .checks{grid-template-columns:1fr;gap:0;margin-top:18px;border-top:1px solid var(--line)}
   .qs .checks li{font-size:15px;padding:11px 0;border-bottom:1px solid var(--line)}
   .qs .cta .btn{flex:1;text-align:center}
-  .mosaico{grid-template-columns:1fr 1fr;gap:10px}
-  .tile{padding:16px;gap:8px}
-  .tile .ico{width:40px;height:40px;border-radius:12px}.tile .ico svg{width:21px;height:21px}
-  .tile h3{font-size:15px}
+  .mosaico{grid-template-columns:repeat(3,1fr);gap:8px}
+  .tile{padding:14px 8px;gap:8px;align-items:center;text-align:center}
+  .tile .ico{width:38px;height:38px;border-radius:12px}.tile .ico svg{width:20px;height:20px}
+  .tile h3{font-size:12.5px;line-height:1.25}
   .tile p{display:none}
+  .tile .tbd{align-self:center;font-size:9.5px;padding:1px 5px}
   .ozono{padding:26px;gap:20px;margin-top:16px}
   .ozono p{font-size:15px}
   .ozono>div:last-child{display:none}
@@ -452,11 +453,11 @@ input:focus-visible,textarea:focus-visible,select:focus-visible{border-bottom-wi
 
 /* Preguntas en dos columnas (ordenador) y solo 4 visibles en el móvil */
 .faq{grid-template-columns:1fr 1fr;align-items:start;gap:12px 24px}
-.faq-mas{display:none;text-align:center;margin-top:18px}
+.ver-mas{display:none;text-align:center;margin-top:18px}
 @media(max-width:860px){
   .faq{grid-template-columns:1fr}
   .faq:not(.todas) .extra{display:none}
-  .faq-mas{display:block}
+  .ver-mas{display:block}
 }
 
 /* Selector de servicio */
@@ -516,3 +517,15 @@ body.sheet-abierto .menu-fondo{z-index:65}
   .burger span:before{top:-5px}.burger span:after{top:5px}
   .menu{padding-top:2px}
 }
+
+/* Bloque del ozono: versión corta en el móvil */
+.ozono-corto{display:none}
+.ozono-mas{display:inline-block;margin-top:16px;font-weight:600;color:var(--cream);border-bottom:1px solid var(--sage)}
+@media(max-width:560px){
+  .ozono{padding:22px 20px}
+  .ozono h3{font-size:20px!important;margin:8px 0 8px}
+  .ozono>div:first-child>p:not(.ozono-corto){display:none}
+  .ozono-corto{display:block;font-size:14px!important}
+  .ozono-mas{margin-top:12px;font-size:14px}
+}
+
