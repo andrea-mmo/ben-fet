@@ -1,5 +1,5 @@
 /* Estilo de las páginas legales, con los mismos colores y letras que la web */
-:root{--cream:#f6f1e7;--paper:#fbf8f1;--forest:#1f3d2b;--leaf:#4f7a52;--ink:#22302a;--muted:#6a766e;--line:#e2dccd}
+:root{--cream:#f6f1e7;--paper:#fbf8f1;--forest:#1f3d2b;--leaf:#4f7a52;--ink:#22302a;--muted:#5f6b63;--line:#e2dccd}
 *{box-sizing:border-box;margin:0}
 body{font-family:"DM Sans",system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.7}
 a{color:inherit}
