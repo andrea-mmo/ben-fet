@@ -29,7 +29,7 @@ header nav{display:flex;justify-content:space-between;align-items:center;gap:20p
 .menu a:hover{border-color:var(--forest)}
 
 /* Portada */
-.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center;padding:40px 0 100px}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;padding-top:40px;padding-bottom:100px}
 .eyebrow{display:block;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--leaf-text);font-weight:600}
 h1{font-size:clamp(42px,6vw,74px);margin:18px 0 22px}
 h1 i{color:var(--clay)}
@@ -105,7 +105,9 @@ section.alt{background:var(--paper)}
 .mapa{width:100%;aspect-ratio:4/3;border:1px solid var(--line);border-radius:24px;background:var(--sage);display:block}
 
 /* Preguntas */
-.faq{max-width:820px}
+.preg{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+.preg .head{display:block;margin:0}
+.preg .head p{margin-top:16px}
 .faq details{border-top:1px solid var(--line);padding:20px 0}
 .faq details:last-child{border-bottom:1px solid var(--line)}
 .faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;font-family:Fraunces,serif;font-size:21px;line-height:1.35}
@@ -115,7 +117,7 @@ section.alt{background:var(--paper)}
 .faq details p{color:var(--muted);margin-top:10px}
 
 /* Contacto */
-.contacto{display:grid;grid-template-columns:1fr 1fr;gap:70px}
+.contacto{display:grid;grid-template-columns:1fr 1fr;gap:60px}
 .contacto h2{font-size:clamp(32px,4vw,46px);margin:12px 0 16px}
 .contacto>div>p{color:var(--muted)}
 .datos{margin-top:28px;display:grid;gap:12px}
@@ -136,16 +138,29 @@ form .btn{justify-self:start;margin-top:8px}
 #estado.ok{color:var(--leaf-text)}#estado.err{color:#a24d2a}
 
 /* Pie */
-footer{background:var(--forest);color:var(--sage);padding:48px 0 100px;font-size:14px}
-.pie{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
-.pie-logo{display:inline-block;background:var(--cream);border-radius:18px;padding:12px 16px;margin-bottom:16px}
-.pie-logo img{display:block;width:170px;height:auto}
-.pie p{max-width:300px}
-.pie h4{color:var(--cream);font-weight:600;font-size:13px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:10px}
-.pie li{margin-bottom:4px}
-.pie a:hover{color:var(--cream)}
-.legal{margin-top:36px;padding-top:20px;border-top:1px solid rgba(201,216,192,.25);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
-.legal nav{display:flex;gap:18px}
+footer{background:var(--forest);color:var(--sage);padding:56px 0 96px;font-size:15px}
+.pie-top{display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap;padding-bottom:40px;border-bottom:1px solid rgba(201,216,192,.2)}
+.pie-marca{display:flex;align-items:center;gap:24px}
+.pie-logo{flex:none;display:flex;align-items:center;gap:12px;color:var(--cream)}
+.pie-icono{width:48px;height:48px;border-radius:12px;background:var(--cream);display:grid;place-items:center}
+.pie-icono img{display:block;width:30px;height:auto}
+.pie-nombre{font-family:Fraunces,Georgia,serif;font-size:26px;line-height:1;display:flex;flex-direction:column;gap:5px}
+.pie-nombre small{font:600 10px "DM Sans",sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--sage)}
+.pie-marca p{padding-left:24px;border-left:1px solid rgba(201,216,192,.25)}
+.pie-marca p{max-width:360px;color:var(--sage);line-height:1.5}
+.pie-top .cta{margin:0}
+.pie-top .btn{background:var(--cream);color:var(--forest);border-color:var(--cream)}
+.pie-top .btn:hover{background:var(--sage);border-color:var(--sage)}
+.pie-top .btn.alt{background:transparent;color:var(--cream);border-color:rgba(201,216,192,.5)}
+.pie-top .btn.alt:hover{border-color:var(--cream);background:transparent}
+.pie-cols{display:grid;grid-template-columns:repeat(4,1fr);gap:60px;padding:40px 0}
+.pie-cols h4{color:var(--cream);font-weight:600;font-size:12px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:14px}
+.pie-cols li{margin-bottom:8px;line-height:1.5}
+.pie-cols address{font-style:normal;line-height:1.5;margin-bottom:8px}
+footer a{transition:color .15s}
+footer a:hover{color:var(--cream)}
+.legal{padding-top:22px;border-top:1px solid rgba(201,216,192,.2);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:14px}
+.legal nav{display:flex;gap:22px}
 
 /* Botón de WhatsApp */
 .wa{position:fixed;right:18px;bottom:18px;z-index:50;width:56px;height:56px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 24px -8px rgba(0,0,0,.4);transition:.2s}
@@ -171,14 +186,16 @@ footer{background:var(--forest);color:var(--sage);padding:48px 0 100px;font-size
 }
 @media(max-width:860px){
   section{padding:64px 0}
-  .hero,.head,.zona,.contacto,.grupos,.fotos,.revs,.pie,.ozono{grid-template-columns:1fr}
+  .hero,.head,.zona,.contacto,.grupos,.fotos,.revs,.ozono,.preg{grid-template-columns:1fr}
+  .preg{gap:36px}
+  .pie-cols{grid-template-columns:1fr 1fr;gap:32px 24px}
   .ozono{padding:30px;gap:28px}
   .hero{gap:40px;padding-bottom:64px}
   .head{gap:14px;margin-bottom:36px}
   .cifras{grid-template-columns:1fr 1fr}
   .zona,.contacto{gap:36px}
 }
-@media(max-width:560px){.logo small,.largo{display:none}.corto{display:inline}header .btn{padding:11px 18px;font-size:15px}.two{grid-template-columns:1fr}}
+@media(max-width:560px){.pie-marca{flex-direction:column;align-items:flex-start;gap:16px}.pie-marca p{padding-left:0;border-left:0}.pie-top .cta{width:100%;flex-direction:column}.pie-top .btn{text-align:center}.logo small,.largo{display:none}.corto{display:inline}header .btn{padding:11px 18px;font-size:15px}.two{grid-template-columns:1fr}}
 
 /* Accesibilidad */
 .saltar{position:absolute;left:16px;top:-60px;z-index:100;background:var(--forest);color:var(--cream);padding:10px 18px;border-radius:999px;font-weight:500;transition:top .15s}
