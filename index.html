@@ -105,7 +105,7 @@
 <header class="cabecera-fija"><div class="wrap cabecera">
   <nav aria-label="Principal">
     <a class="logo" href="#"><img src="logo.svg" alt="" width="35" height="34">Ben Fet</a>
-    <div class="menu" id="menu"><a href="#quienes">Quiénes somos</a><a href="#servicios">Servicios</a><a href="#zona">Zona</a><a href="#contacto">Contacto</a></div>
+    <div class="menu" id="menu"><a href="#quienes">Quiénes somos</a><a href="#servicios">Servicios</a><a href="#zona">Zona</a><a href="#contacto">Contacto</a><div class="menu-cta"><a class="btn" href="#contacto">Pedir presupuesto</a><a class="btn alt" href="tel:+34964826287">Llamar al 964 826 287</a></div></div>
     <div class="acciones">
       <a class="tel-cab" href="tel:+34964826287" aria-label="Llamar al 964 826 287" title="Llamar al 964 826 287"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-3 2a12 12 0 006 6l2-3 5 2v4a2 2 0 01-2 2A18 18 0 013 5a2 2 0 012-2z"/></svg></a>
       <a class="btn" href="#contacto"><span class="largo">Pedir presupuesto</span><span class="corto">Presupuesto</span></a>
@@ -299,7 +299,7 @@
         <div class="selector">
           <input type="hidden" name="servicio" value="">
           <button type="button" class="selector-btn" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="lbl-servicio sel-texto"><span id="sel-texto">Elegir…</span></button>
-          <ul class="selector-lista" role="listbox" aria-labelledby="lbl-servicio" tabindex="-1" hidden><li class="sel-grupo" role="presentation">En casa</li><li role="option" data-v="Limpieza del hogar" aria-selected="false">Limpieza del hogar</li><li role="option" data-v="Servicio doméstico" aria-selected="false">Servicio doméstico</li><li role="option" data-v="Pisos turísticos" aria-selected="false">Pisos turísticos</li><li role="option" data-v="Limpieza por ozono" aria-selected="false">Limpieza por ozono</li><li class="sel-grupo" role="presentation">Empresas y comunidades</li><li role="option" data-v="Oficinas y locales" aria-selected="false">Oficinas y locales</li><li role="option" data-v="Comunidades y parkings" aria-selected="false">Comunidades y parkings</li><li role="option" data-v="Cocinas de restaurantes" aria-selected="false">Cocinas de restaurantes</li><li role="option" data-v="Cristales" aria-selected="false">Cristales</li><li role="option" data-v="Conserjería" aria-selected="false">Conserjería</li><li class="sel-grupo" role="presentation">Trabajos especiales</li><li role="option" data-v="Pulido de suelos" aria-selected="false">Pulido de suelos</li><li role="option" data-v="Piscinas" aria-selected="false">Piscinas</li><li role="option" data-v="Fachadas con grúa" aria-selected="false">Fachadas con grúa</li><li role="option" data-v="Reparaciones y fontanería" aria-selected="false">Reparaciones y fontanería</li><li role="option" data-v="Otro" aria-selected="false">Otro</li></ul>
+          <ul class="selector-lista" role="listbox" aria-labelledby="lbl-servicio" tabindex="-1" hidden><li class="sel-titulo" role="presentation">Elige un servicio<button type="button" class="sel-cerrar" aria-label="Cerrar">✕</button></li><li class="sel-grupo" role="presentation">En casa</li><li role="option" data-v="Limpieza del hogar" aria-selected="false">Limpieza del hogar</li><li role="option" data-v="Servicio doméstico" aria-selected="false">Servicio doméstico</li><li role="option" data-v="Pisos turísticos" aria-selected="false">Pisos turísticos</li><li role="option" data-v="Limpieza por ozono" aria-selected="false">Limpieza por ozono</li><li class="sel-grupo" role="presentation">Empresas y comunidades</li><li role="option" data-v="Oficinas y locales" aria-selected="false">Oficinas y locales</li><li role="option" data-v="Comunidades y parkings" aria-selected="false">Comunidades y parkings</li><li role="option" data-v="Cocinas de restaurantes" aria-selected="false">Cocinas de restaurantes</li><li role="option" data-v="Cristales" aria-selected="false">Cristales</li><li role="option" data-v="Conserjería" aria-selected="false">Conserjería</li><li class="sel-grupo" role="presentation">Trabajos especiales</li><li role="option" data-v="Pulido de suelos" aria-selected="false">Pulido de suelos</li><li role="option" data-v="Piscinas" aria-selected="false">Piscinas</li><li role="option" data-v="Fachadas con grúa" aria-selected="false">Fachadas con grúa</li><li role="option" data-v="Reparaciones y fontanería" aria-selected="false">Reparaciones y fontanería</li><li role="option" data-v="Otro" aria-selected="false">Otro</li></ul>
         </div>
       </div>
     </div>
@@ -343,6 +343,7 @@ document.querySelectorAll('.selector').forEach(sel => {
         texto = sel.querySelector('#sel-texto'), campo = sel.querySelector('input'),
         opciones = [...lista.querySelectorAll('[role=option]')];
   const abrir = si => { lista.hidden = !si; btn.setAttribute('aria-expanded', si); sel.classList.toggle('abierto', si);
+    document.body.classList.toggle('sheet-abierto', si && matchMedia('(max-width:560px)').matches);
     if (si) { const o = opciones.find(o => o.getAttribute('aria-selected') === 'true');
       lista.scrollTop = o ? o.offsetTop - 40 : 0; (o || opciones[0]).focus({ preventScroll: true }); } };
   const elegir = o => { opciones.forEach(x => x.setAttribute('aria-selected', x === o)); campo.value = o.dataset.v;
@@ -358,6 +359,7 @@ document.querySelectorAll('.selector').forEach(sel => {
     else if (e.key === 'Escape' || e.key === 'Tab') { abrir(false); if (e.key === 'Escape') btn.focus(); }
   });
   document.addEventListener('click', e => { if (!sel.contains(e.target)) abrir(false); });
+  sel.querySelector('.sel-cerrar').addEventListener('click', e => { e.stopPropagation(); abrir(false); btn.focus(); });
   sel.closest('form').addEventListener('reset', () => { campo.value = ''; texto.textContent = 'Elegir…';
     sel.classList.remove('elegido'); opciones.forEach(x => x.setAttribute('aria-selected', 'false')); });
 });
