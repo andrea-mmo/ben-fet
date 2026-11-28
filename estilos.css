@@ -24,7 +24,7 @@ header nav{display:flex;justify-content:space-between;align-items:center;gap:20p
 .logo img{height:34px;width:auto}
 .logo small{font:600 11px "DM Sans",sans-serif;letter-spacing:.14em;text-transform:uppercase;opacity:.6}
 .corto{display:none}
-.menu{display:flex;gap:28px;font-size:15px}
+.menu{display:flex;gap:36px;font-size:15px}
 .menu a{border-bottom:1px solid transparent}
 .menu a:hover{border-color:var(--forest)}
 
@@ -250,8 +250,9 @@ input:focus-visible,textarea:focus-visible,select:focus-visible{border-bottom-wi
 .cabecera-fija{position:sticky;top:0;z-index:60;background:rgba(246,241,231,.92);backdrop-filter:blur(8px);border-bottom:1px solid transparent;transition:border-color .2s}
 .cabecera-fija.scroll{border-color:var(--line)}
 .cabecera-fija nav{padding:16px 0}
-.tel-cab{display:flex;align-items:center;gap:8px;font-weight:600;color:var(--forest);font-size:15px}
-.tel-cab svg{width:18px;height:18px}
+.tel-cab{width:46px;height:46px;border-radius:50%;border:1px solid var(--forest);display:grid;place-items:center;color:var(--forest);transition:.2s;flex:none}
+.tel-cab:hover{background:var(--forest);color:var(--cream)}
+.tel-cab svg{width:19px;height:19px}
 .ic{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 .confianza{background:var(--forest);color:var(--cream)}
 .confianza ul{display:flex;justify-content:space-between;align-items:center;padding:26px 0}
@@ -296,7 +297,6 @@ input:focus-visible,textarea:focus-visible,select:focus-visible{border-bottom-wi
 .franja .btn{background:var(--cream);color:var(--forest);border-color:var(--cream)}
 .franja .btn.alt{background:transparent;color:var(--cream);border-color:var(--sage)}
 .cifras h3,.rev .quien b{font-family:"DM Sans",sans-serif;font-weight:600}
-@media(max-width:1000px){.tel-cab span{display:none}}
 @media(max-width:1000px){.confianza ul{display:grid;grid-template-columns:1fr 1fr;gap:20px 24px}.confianza .sep{display:none}}
 @media(max-width:860px){.mosaico{grid-template-columns:1fr 1fr}.qs{grid-template-columns:1fr;gap:36px}.qs .foto .chapa{left:12px}.pasos{grid-template-columns:1fr 1fr;row-gap:36px}.paso:after{display:none}}
 @media(max-width:560px){.tel-cab{display:none}.confianza ul{grid-template-columns:1fr;gap:16px}.qs .checks{grid-template-columns:1fr}.mosaico{grid-template-columns:1fr}}
