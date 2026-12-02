@@ -1,9 +1,10 @@
 // Menú del móvil: panel bajo la cabecera con fondo oscurecido
 const burger = document.querySelector('.burger'), menu = document.getElementById('menu');
 const fondo = document.createElement('div'); fondo.className = 'menu-fondo'; document.body.appendChild(fondo);
+const ETIQUETAS = { es: ['Abrir menú', 'Cerrar menú'], en: ['Open menu', 'Close menu'], fr: ['Ouvrir le menu', 'Fermer le menu'], 'ca-valencia': ['Obrir el menú', 'Tancar el menú'] };
 function ponerMenu(abrir){
   menu.classList.toggle('abierto', abrir); document.body.classList.toggle('menu-abierto', abrir);
-  burger.setAttribute('aria-expanded', abrir); burger.setAttribute('aria-label', abrir ? 'Cerrar menú' : 'Abrir menú');
+  burger.setAttribute('aria-expanded', abrir); burger.setAttribute('aria-label', (ETIQUETAS[document.documentElement.lang] || ETIQUETAS.es)[abrir ? 1 : 0]);
 }
 const cerrarMenu = () => ponerMenu(false);
 burger.addEventListener('click', () => ponerMenu(!menu.classList.contains('abierto')));
