@@ -481,7 +481,7 @@ body.sheet-abierto .menu-fondo{z-index:65}
 .tile[data-servicio]:after{content:"Pedir presupuesto"}
 @media(min-width:561px){
   html[lang=en] .tile:after{content:"See service"}html[lang=en] .tile[data-servicio]:after{content:"Get a quote"}
-  html[lang=fr] .tile:after{content:"Voir le service"}html[lang=fr] .tile[data-servicio]:after{content:"Demander un devis"}
+  html[lang=fr] .tile:after{content:"Voir le service"}html[lang=fr] .tile[data-servicio]:after{content:"Devis"}
   html[lang=ca-valencia] .tile:after{content:"Veure el servei"}html[lang=ca-valencia] .tile[data-servicio]:after{content:"Demanar pressupost"}
 }
 .tile:hover:after{color:var(--forest);background-position:100% calc(50% + 6px)}
@@ -562,13 +562,25 @@ body.sheet-abierto .menu-fondo{z-index:65}
   body.menu-abierto .barra-movil,body.sheet-abierto .barra-movil{display:none}
 }
 
-/* Selector de idioma: en el menú del ordenador, pastillas pequeñas; en el móvil, al pie del panel */
-.menu .idiomas{display:flex;gap:2px;align-items:center;margin-left:-12px}
-.menu .idiomas a{border:0;padding:3px 7px;border-radius:999px;font-size:12.5px;font-weight:600;letter-spacing:.05em;color:var(--muted)}
-.menu .idiomas a:hover{color:var(--forest)}
-.menu .idiomas a[aria-current]{background:var(--cream);color:var(--forest)}
+/* Selector de idioma: en el ordenador, botón «ES ▾» que despliega la lista; en el móvil, códigos al pie del menú */
+.idiomas{position:relative;margin-left:-14px}
+.idiomas-btn{display:flex;align-items:center;gap:3px;background:none;border:0;cursor:pointer;padding:6px 8px 6px 10px;border-radius:999px;font:600 13px/1 "DM Sans",sans-serif;letter-spacing:.05em;color:var(--muted);transition:background .2s,color .2s}
+.idiomas-btn svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s}
+.idiomas-btn:hover,.idiomas.abierto .idiomas-btn{background:var(--cream);color:var(--forest)}
+.idiomas.abierto .idiomas-btn svg{transform:rotate(180deg)}
+.idiomas-lista{display:none;position:absolute;top:calc(100% + 12px);left:50%;transform:translateX(-50%);min-width:170px;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:14px;padding:6px;box-shadow:0 18px 40px -20px rgba(34,48,42,.45);z-index:70}
+.idiomas.abierto .idiomas-lista{display:flex}
+.menu .idiomas-lista a{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:9px 12px;border:0;border-radius:9px;font-size:15px;color:var(--ink)}
+.menu .idiomas-lista a b{font-size:11.5px;font-weight:600;letter-spacing:.06em;color:var(--muted)}
+.menu .idiomas-lista a:hover{background:var(--paper)}
+.menu .idiomas-lista a[aria-current]{background:var(--cream);color:var(--forest);font-weight:600}
 @media(max-width:1000px){
-  .menu .idiomas{margin:18px 0 0;gap:8px}
-  .menu .idiomas a{padding:8px 16px;font-size:14px;border:1px solid var(--line)}
-  .menu .idiomas a[aria-current]{background:var(--forest);border-color:var(--forest);color:var(--cream)}
+  .idiomas{margin:18px 0 0}
+  .idiomas-btn{display:none}
+  .idiomas-lista,.idiomas.abierto .idiomas-lista{display:flex;flex-direction:row;gap:8px;position:static;transform:none;min-width:0;background:none;border:0;padding:0;box-shadow:none}
+  .menu .idiomas-lista a{padding:8px 16px;border:1px solid var(--line);border-radius:999px;font-size:14px}
+  .menu .idiomas-lista a span{display:none}
+  .menu .idiomas-lista a b{font-size:14px;color:var(--ink);letter-spacing:.05em}
+  .menu .idiomas-lista a[aria-current]{background:var(--forest);border-color:var(--forest)}
+  .menu .idiomas-lista a[aria-current] b{color:var(--cream)}
 }

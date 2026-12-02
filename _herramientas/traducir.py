@@ -122,13 +122,24 @@ def etiqueta(tag, origen, destino, idioma):
     return ATRIB.sub(cambia, tag)
 
 
+NOMBRES = {'es': 'Español', 'en': 'English', 'fr': 'Français', 'va': 'Valencià'}
+FLECHA = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>'
+
+
 def selector(pagina, idioma_actual):
+    """Selector de idioma: en el ordenador, un botón con el idioma actual que despliega la lista;
+    en el móvil, la lista se ve siempre dentro del menú, solo con los códigos."""
     destino = version(pagina, idioma_actual)
     enlaces = ''.join(
         f'<a href="{relativa(version(pagina, i), destino, True)}" hreflang="{HREFLANG[i]}" lang="{LANG[i]}"'
-        + (' aria-current="page"' if i == idioma_actual else '') + f'>{i.upper()}</a>'
+        + (' aria-current="page"' if i == idioma_actual else '') + f'><span>{NOMBRES[i]}</span><b>{i.upper()}</b></a>'
         for i in ('es',) + IDIOMAS)
-    return f'<!--idiomas--><div class="idiomas" role="group" aria-label="{IDIOMA[idioma_actual]}">{enlaces}</div><!--/idiomas-->'
+    etiqueta = IDIOMA[idioma_actual]
+    return ('<!--idiomas--><div class="idiomas">'
+            f'<button type="button" class="idiomas-btn" aria-expanded="false" aria-controls="idiomas-lista" '
+            f'aria-label="{etiqueta}: {NOMBRES[idioma_actual]}">{idioma_actual.upper()}{FLECHA}</button>'
+            f'<div class="idiomas-lista" id="idiomas-lista" role="group" aria-label="{etiqueta}">{enlaces}</div>'
+            '</div><!--/idiomas-->')
 
 
 def alternativas(pagina):
@@ -156,6 +167,7 @@ def prepara_castellano(pagina):
 
 def genera(pagina, html, idioma):
     destino = version(pagina, idioma)
+    html = SEL.sub('<!--idiomas--><!--/idiomas-->', html)
     trozos = []
     for tok in TOKEN.split(html):
         if not tok or tok.startswith(('<!--', '<!')):

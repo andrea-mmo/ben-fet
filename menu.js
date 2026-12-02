@@ -16,3 +16,13 @@ addEventListener('resize', () => { if (innerWidth > 1000) cerrarMenu(); });
 // Cabecera fija: línea inferior al bajar
 const cabFija = document.querySelector('.cabecera-fija');
 if (cabFija) addEventListener('scroll', () => cabFija.classList.toggle('scroll', scrollY > 10), { passive: true });
+
+// Selector de idioma del ordenador: el botón abre y cierra la lista
+const idiomas = document.querySelector('.idiomas');
+if (idiomas) {
+  const btn = idiomas.querySelector('.idiomas-btn');
+  const ponerIdiomas = abrir => { idiomas.classList.toggle('abierto', abrir); btn.setAttribute('aria-expanded', abrir); };
+  btn.addEventListener('click', () => ponerIdiomas(!idiomas.classList.contains('abierto')));
+  document.addEventListener('click', e => { if (!idiomas.contains(e.target)) ponerIdiomas(false); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && idiomas.classList.contains('abierto')) { ponerIdiomas(false); btn.focus(); } });
+}
