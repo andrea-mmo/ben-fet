@@ -18,15 +18,15 @@
 <link rel="stylesheet" href="../../fuentes/fuentes.css">
 <link rel="stylesheet" href="../../estilos.css">
 </head>
-<body>
+<body class="con-barra">
 <a class="saltar" href="#contenido">Saltar al contenido</a>
 <header class="cabecera-fija"><div class="wrap cabecera">
   <nav aria-label="Principal">
     <a class="logo" href="../../index.html"><img src="../../logo.svg" alt="" width="35" height="34">Ben Fet</a>
-    <div class="menu" id="menu"><a href="../../index.html#quienes">Quiénes somos</a><a href="../../index.html#servicios">Servicios</a><a href="../../index.html#zona">Zona</a><a href="../../index.html#contacto">Contacto</a><div class="menu-cta"><a class="btn" href="../../index.html#contacto">Pedir presupuesto</a><a class="btn alt" href="tel:+34964826287">Llamar al 964 826 287</a></div></div>
+    <div class="menu" id="menu"><a href="../../index.html#quienes">Quiénes somos</a><a href="../../index.html#servicios">Servicios</a><a href="../../index.html#zona">Zona</a><a href="../../index.html#contacto">Contacto</a><div class="menu-cta"><a class="btn" href="#presupuesto">Pedir presupuesto</a><a class="btn alt" href="tel:+34964826287">Llamar al 964 826 287</a></div></div>
     <div class="acciones">
       <a class="tel-cab" href="tel:+34964826287" aria-label="Llamar al 964 826 287" title="Llamar al 964 826 287"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-3 2a12 12 0 006 6l2-3 5 2v4a2 2 0 01-2 2A18 18 0 013 5a2 2 0 012-2z"/></svg></a>
-      <a class="btn" href="../../index.html#contacto"><span class="largo">Pedir presupuesto</span><span class="corto">Presupuesto</span></a>
+      <a class="btn" href="#presupuesto"><span class="largo">Pedir presupuesto</span><span class="corto">Presupuesto</span></a>
       <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span></span></button>
     </div>
   </nav>
@@ -34,57 +34,90 @@
 
 <main id="contenido">
 <div class="wrap">
-  <p class="migas"><a href="../../index.html">Inicio</a> › <a href="../../index.html#servicios">Servicios</a></p>
-  <div class="pagina-top">
-  <div class="pagina-hero">
-      <span class="eyebrow">Servicios · Trabajos especiales</span>
-      <h1>Pulido de suelos <i>en Benicarló.</i></h1>
-      <p>Un suelo muy transitado pierde poco a poco su brillo y se vuelve opaco. Lo tratamos y lo recuperamos para que vuelva a quedar como nuevo, en casas, oficinas y locales.</p>
-      <div class="cta"><a class="btn" href="../../index.html#contacto">Pedir presupuesto</a><a class="btn alt" href="tel:+34964826287">Llamar al 964 826 287</a></div>
-    </div>
-  <aside class="ficha" aria-label="Resumen del servicio">
-    <div class="ficha-top"><span class="ficha-ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/><path d="M19 15l1 2 2 1-2 1-1 2-1-2-2-1 2-1z"/></svg></span><b>Pulido de suelos</b></div>
-    <ul>
-      <li><span class="mini"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-8 6-14 15-14 0 9-6 15-14 15"/><path d="M5 19l7-7"/></svg></span><span><small>Suelos</small>Duros de todo tipo, flotantes y alfombras</span></li>
-      <li><span class="mini"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c1-3 3-5 6-5s5 2 6 5M15 15c2 0 4 1 5 4"/></svg></span><span><small>Maquinaria</small>Propia, adecuada a cada material</span></li>
-      <li><span class="mini"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 14l2 2 4-4"/></svg></span><span><small>Presupuesto</small>Después de ver el suelo</span></li>
-    </ul>
-    <a class="ficha-tel" href="tel:+34964826287"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-3 2a12 12 0 006 6l2-3 5 2v4a2 2 0 01-2 2A18 18 0 013 5a2 2 0 012-2z"/></svg><span><small>¿Dudas? Llámanos</small>964 826 287</span></a>
-  </aside>
+  <p class="migas"><a href="../../index.html">Inicio</a> › <a href="../../index.html#servicios">Servicios</a> › <b>Pulido de suelos</b></p>
+  <div class="f-cab">
+    <div><span class="eyebrow">Servicios · Trabajos especiales</span><h1>Pulido de suelos</h1></div>
+    <div class="datos"><div><small>Suelos</small><b>Duros, flotantes y alfombras</b></div><div><small>Maquinaria</small><b>Propia, para cada material</b></div><div><small>Presupuesto</small><b>Después de ver el suelo</b></div></div>
+  </div>
+
+  <div class="f-cuerpo">
+    <article>
+      <div class="ph f-foto">Foto de un suelo recién pulido</div>
+      <p class="f-intro">Un suelo muy transitado pierde poco a poco su brillo y se vuelve opaco. Lo tratamos y lo recuperamos para que vuelva a quedar como nuevo, en casas, oficinas y locales.</p>
+
+      <section class="f-sec">
+        <h2>Qué hacemos</h2>
+        <div class="tabla-modos">
+            <div><b>Pulido y abrillantado</b><span>Devolvemos el brillo a suelos duros de cualquier tipo.</span></div>
+            <div><b>Vitrificado y sellado</b><span>Protegemos el suelo para que dure más y sea más fácil de mantener.</span></div>
+            <div><b>Decapado</b><span>Eliminamos ceras y sellos envejecidos antes de aplicar uno nuevo.</span></div>
+            <div><b>Suelos flotantes</b><span>Recuperación y sellado para alargar su vida útil.</span></div>
+            <div><b>Alfombras</b><span>Lavado y recuperación de todo tipo de alfombras.</span></div>
+          </div>
+      </section>
+
+      <section class="f-sec">
+        <h2>Cómo trabajamos</h2>
+        <div class="tabla-modos">
+            <div><b>Vemos el suelo antes</b><span>Para saber qué tratamiento necesita y darte un presupuesto ajustado.</span></div>
+            <div><b>Maquinaria propia</b><span>Pulidoras y productos adecuados para cada material.</span></div>
+            <div><b>Mantenimiento</b><span>Te contamos cómo cuidarlo para que el brillo dure.</span></div>
+          </div>
+      </section>
+
+      <section class="f-sec">
+        <h2>Preguntas frecuentes</h2>
+        <div class="faq">
+            <details open><summary>¿Cuánto se tarda en pulir un suelo?</summary><p><span class="tbd">Respuesta pendiente</span></p></details>
+            <details><summary>¿Se puede pisar enseguida?</summary><p><span class="tbd">Respuesta pendiente</span></p></details>
+            <details><summary>¿Hay que sacar los muebles?</summary><p><span class="tbd">Respuesta pendiente</span></p></details>
+            <details><summary>¿Cada cuánto hay que volver a pulirlo?</summary><p><span class="tbd">Respuesta pendiente</span></p></details>
+        </div>
+      </section>
+
+      <section class="f-sec">
+        <h2>Otros servicios</h2>
+        <div class="otros-l">
+          <a href="../../servicios-de-limpieza/hogares/">Limpieza de hogares</a>
+          <a href="../../servicios-de-limpieza/empresas/">Empresas y comunidades</a>
+          <a href="../../limpieza-por-ozono/">Limpieza por ozono</a>
+          <a href="../../index.html#servicios">Ver los 12 servicios</a>
+        </div>
+      </section>
+    </article>
+
+    <aside class="lateral" id="presupuesto" aria-label="Pedir presupuesto">
+      <form id="form" class="tarjeta-form" novalidate data-servicio="Pulido de suelos">
+        <h3>Pide tu presupuesto</h3>
+        <p class="sub">Gratis y sin compromiso.</p>
+        <input type="hidden" name="_subject" value="Nueva solicitud desde la web (Pulido de suelos)">
+        <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="campo"><span id="lbl-servicio">Servicio</span>
+          <div class="selector">
+            <input type="hidden" name="servicio" value="">
+            <button type="button" class="selector-btn" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="lbl-servicio sel-texto"><span id="sel-texto">Elegir…</span></button>
+            <ul class="selector-lista" role="listbox" aria-labelledby="lbl-servicio" tabindex="-1" hidden><li class="sel-titulo" role="presentation">Elige un servicio<button type="button" class="sel-cerrar" aria-label="Cerrar">✕</button></li><li class="sel-grupo" role="presentation">En casa</li><li role="option" data-v="Limpieza del hogar" aria-selected="false">Limpieza del hogar</li><li role="option" data-v="Servicio doméstico" aria-selected="false">Servicio doméstico</li><li role="option" data-v="Pisos turísticos" aria-selected="false">Pisos turísticos</li><li role="option" data-v="Limpieza por ozono" aria-selected="false">Limpieza por ozono</li><li class="sel-grupo" role="presentation">Empresas y comunidades</li><li role="option" data-v="Oficinas y locales" aria-selected="false">Oficinas y locales</li><li role="option" data-v="Comunidades y parkings" aria-selected="false">Comunidades y parkings</li><li role="option" data-v="Cocinas de restaurantes" aria-selected="false">Cocinas de restaurantes</li><li role="option" data-v="Cristales" aria-selected="false">Cristales</li><li role="option" data-v="Conserjería" aria-selected="false">Conserjería</li><li class="sel-grupo" role="presentation">Trabajos especiales</li><li role="option" data-v="Pulido de suelos" aria-selected="false">Pulido de suelos</li><li role="option" data-v="Piscinas" aria-selected="false">Piscinas</li><li role="option" data-v="Fachadas con grúa" aria-selected="false">Fachadas con grúa</li><li role="option" data-v="Reparaciones y fontanería" aria-selected="false">Reparaciones y fontanería</li><li role="option" data-v="Otro" aria-selected="false">Otro</li></ul>
+          </div>
+        </div>
+        <label class="campo"><span>Nombre *</span><input name="nombre" autocomplete="name" required></label>
+        <label class="campo"><span>Teléfono *</span><input type="tel" name="telefono" autocomplete="tel" required></label>
+        <label class="campo"><span>Cuéntanos un poco *</span><textarea name="mensaje" rows="2" placeholder="Por ejemplo: Salón de mármol de 40 m²" required></textarea></label>
+        <label class="check"><input type="checkbox" name="privacidad" required> <span>He leído y acepto la <a href="../../privacidad.html" target="_blank">política de privacidad</a>. *</span></label>
+        <button class="btn">Enviar solicitud</button>
+        <p id="estado" role="status" aria-live="polite"></p>
+      </form>
+      <a class="o-llama" href="tel:+34964826287"><span class="bola"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-3 2a12 12 0 006 6l2-3 5 2v4a2 2 0 01-2 2A18 18 0 013 5a2 2 0 012-2z"/></svg></span><span><small>¿Prefieres llamar?</small><b>964 826 287</b></span></a>
+    </aside>
   </div>
 </div>
-
-<section class="alt"><div class="wrap">
-  <div class="dos">
-    <div class="caja"><h2>Qué hacemos</h2><ul>
-      <li><b>Pulido y abrillantado</b><span>Devolvemos el brillo a suelos duros de cualquier tipo.</span></li>
-      <li><b>Vitrificado y sellado</b><span>Protegemos el suelo para que dure más y sea más fácil de mantener.</span></li>
-      <li><b>Decapado</b><span>Eliminamos ceras y sellos envejecidos antes de aplicar uno nuevo.</span></li>
-      <li><b>Suelos flotantes</b><span>Recuperación y sellado para alargar su vida útil.</span></li>
-      <li><b>Alfombras</b><span>Lavado y recuperación de todo tipo de alfombras.</span></li>
-    </ul></div>
-    <div class="caja"><h2>Cómo trabajamos</h2><ul>
-      <li><b>Vemos el suelo antes</b><span>Para saber qué tratamiento necesita y darte un presupuesto ajustado.</span></li>
-      <li><b>Maquinaria propia</b><span>Pulidoras y productos adecuados para cada material.</span></li>
-      <li><b>Mantenimiento</b><span>Te contamos cómo cuidarlo para que el brillo dure.</span></li>
-    </ul></div>
-  </div>
-</div></section>
-
-<section><div class="wrap">
-  <div class="banda">
-    <div><h2>¿Te preparamos un presupuesto?</h2><p>Cuéntanos qué necesitas y te respondemos sin compromiso.</p></div>
-    <div class="cta" style="margin:0"><a class="btn" href="../../index.html#contacto">Pedir presupuesto</a><a class="btn alt" href="tel:+34964826287">964 826 287</a></div>
-  </div>
-  <h2 style="font-size:24px;margin-top:64px">Otros servicios</h2>
-  <div class="otros"><a href="../../servicios-de-limpieza/hogares/">Limpieza de hogares</a><a href="../../servicios-de-limpieza/empresas/">Empresas y comunidades</a><a href="../../limpieza-por-ozono/">Limpieza por ozono</a><a href="../../index.html#servicios">Ver todos</a></div>
-</div></section>
 </main>
+
+<div class="barra-movil"><a class="btn alt" href="tel:+34964826287">Llamar</a><a class="btn" href="#presupuesto">Pedir presupuesto</a></div>
 
 <footer><div class="wrap">
   <div class="pie-top">
     <div class="pie-marca"><a class="pie-logo" href="../../index.html"><span class="pie-icono"><img src="../../logo.svg" alt="" width="30" height="29"></span><span class="pie-nombre">Ben Fet<small>Multiservicios</small></span></a><p>Limpieza y mantenimiento en Benicarló y alrededores desde hace más de 10 años.</p></div>
-    <div class="cta"><a class="btn" href="../../index.html#contacto">Pedir presupuesto</a><a class="btn alt" href="tel:+34964826287">964 826 287</a></div>
+    <div class="cta"><a class="btn" href="#presupuesto">Pedir presupuesto</a><a class="btn alt" href="tel:+34964826287">964 826 287</a></div>
   </div>
   <div class="pie-cols">
     <div><h4>Servicios</h4><ul><li><a href="../../servicios-de-limpieza/hogares/">Limpieza de hogares</a></li><li><a href="../../servicios-de-limpieza/empresas/">Empresas y comunidades</a></li><li><a href="../../servicios-de-limpieza/pulido-de-suelos/">Pulido de suelos</a></li><li><a href="../../limpieza-por-ozono/">Limpieza por ozono</a></li></ul></div>
@@ -99,5 +132,6 @@
 <a class="wa" href="../../index.html#contacto" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.7 11.7 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></a>
 
 <script src="../../menu.js"></script>
+<script src="../../form.js"></script>
 </body>
 </html>

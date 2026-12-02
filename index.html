@@ -331,39 +331,13 @@
 <!-- PENDIENTE: número de WhatsApp en wa.me/34… -->
 <a class="wa" href="#contacto" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.7 11.7 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></a>
 
+<script src="form.js"></script>
 <script>
 // En el móvil, servicios y preguntas muestran solo una parte; el botón despliega el resto
 document.querySelectorAll('[data-abre]').forEach(b => b.addEventListener('click', () => {
   const abierta = document.querySelector(b.dataset.abre).classList.toggle('todas');
   b.textContent = abierta ? b.dataset.menos : b.dataset.mas; b.setAttribute('aria-expanded', abierta);
 }));
-
-// Selector de servicio con el estilo de la web (sustituye al desplegable gris del navegador)
-document.querySelectorAll('.selector').forEach(sel => {
-  const btn = sel.querySelector('.selector-btn'), lista = sel.querySelector('.selector-lista'),
-        texto = sel.querySelector('#sel-texto'), campo = sel.querySelector('input'),
-        opciones = [...lista.querySelectorAll('[role=option]')];
-  const abrir = si => { lista.hidden = !si; btn.setAttribute('aria-expanded', si); sel.classList.toggle('abierto', si);
-    document.body.classList.toggle('sheet-abierto', si && matchMedia('(max-width:560px)').matches);
-    if (si) { const o = opciones.find(o => o.getAttribute('aria-selected') === 'true');
-      lista.scrollTop = o ? o.offsetTop - 40 : 0; (o || opciones[0]).focus({ preventScroll: true }); } };
-  const elegir = o => { opciones.forEach(x => x.setAttribute('aria-selected', x === o)); campo.value = o.dataset.v;
-    texto.textContent = o.dataset.v; sel.classList.add('elegido'); abrir(false); btn.focus(); };
-  opciones.forEach(o => { o.tabIndex = -1; o.addEventListener('click', () => elegir(o)); });
-  btn.addEventListener('click', () => abrir(lista.hidden));
-  btn.addEventListener('keydown', e => { if (e.key === 'ArrowDown') { e.preventDefault(); abrir(true); } });
-  lista.addEventListener('keydown', e => {
-    const i = opciones.indexOf(document.activeElement);
-    if (e.key === 'ArrowDown') { e.preventDefault(); opciones[Math.min(i + 1, opciones.length - 1)].focus({ preventScroll: false }); }
-    else if (e.key === 'ArrowUp') { e.preventDefault(); opciones[Math.max(i - 1, 0)].focus(); }
-    else if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); if (i > -1) elegir(opciones[i]); }
-    else if (e.key === 'Escape' || e.key === 'Tab') { abrir(false); if (e.key === 'Escape') btn.focus(); }
-  });
-  document.addEventListener('click', e => { if (!sel.contains(e.target)) abrir(false); });
-  sel.querySelector('.sel-cerrar').addEventListener('click', e => { e.stopPropagation(); abrir(false); btn.focus(); });
-  sel.closest('form').addEventListener('reset', () => { campo.value = ''; texto.textContent = 'Elegir…';
-    sel.classList.remove('elegido'); opciones.forEach(x => x.setAttribute('aria-selected', 'false')); });
-});
 
 // Servicios sin página propia: llevan al formulario con el servicio ya elegido
 document.querySelectorAll('.tile[data-servicio]').forEach(t => t.addEventListener('click', () => {
@@ -396,27 +370,6 @@ document.querySelectorAll('.fotos, .revs').forEach((car, n) => {
     }, 4000), n * 2000);
 });
 
-// Formulario: se conecta con Formspree (https://formspree.io). Cuando tengamos el correo
-// de la empresa, se crea el formulario allí y se pega aquí su dirección (https://formspree.io/f/xxxxxxx).
-const FORM_ENDPOINT = '';
-const form = document.getElementById('form'), estado = document.getElementById('estado'), boton = form.querySelector('button');
-function aviso(texto, tipo){ estado.textContent = texto; estado.className = tipo || ''; }
-form.addEventListener('submit', async e => {
-  e.preventDefault();
-  const falta = [...form.querySelectorAll('[required]')].find(c => c.type === 'checkbox' ? !c.checked : !c.value.trim());
-  if (falta){ aviso(falta.type === 'checkbox' ? 'Tienes que aceptar la política de privacidad.' : 'Rellena los campos marcados con *.', 'err'); falta.focus(); return; }
-  const email = form.email;
-  if (email.value && !email.checkValidity()){ aviso('Revisa el email, parece que no está bien escrito.', 'err'); email.focus(); return; }
-  if (!FORM_ENDPOINT){ aviso('El formulario todavía no está conectado (falta el correo de la empresa).', 'err'); return; }
-  boton.disabled = true; boton.textContent = 'Enviando…'; aviso('');
-  try {
-    const r = await fetch(FORM_ENDPOINT, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
-    if (!r.ok) throw new Error(r.status);
-    form.reset(); aviso('¡Gracias! Hemos recibido tu mensaje y te contestaremos pronto.', 'ok');
-  } catch {
-    aviso('No se ha podido enviar. Inténtalo de nuevo o llámanos por teléfono.', 'err');
-  } finally { boton.disabled = false; boton.textContent = 'Enviar solicitud'; }
-});
 </script>
 <script src="menu.js"></script>
 </body>
