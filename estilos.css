@@ -37,8 +37,8 @@ h1 i{color:var(--clay)}
 .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
 .art{position:relative;aspect-ratio:4/5;border-radius:240px 240px 24px 24px;background:linear-gradient(180deg,#dbe6d1,var(--sage))}
 .art>svg:first-child{position:absolute;inset:0;width:100%;height:100%;clip-path:inset(0 round 240px 240px 24px 24px)}
-.sello{position:absolute;left:72.5%;top:26%;width:34%;transform:translate(-50%,-50%)}
-.ring{transform-box:view-box;transform-origin:50% 50%;animation:gira 30s linear infinite}
+/* Texto que gira alrededor del sol de la ilustración */
+.anillo{transform-box:view-box;transform-origin:290px 130px;animation:gira 30s linear infinite}
 @keyframes gira{to{transform:rotate(360deg)}}
 
 /* Secciones: todas con la misma estructura y el mismo espacio */
@@ -213,7 +213,7 @@ body.menu-abierto .wa,body.sheet-abierto .wa{opacity:0;pointer-events:none}
 .saltar:focus{top:12px}
 a:focus-visible,button:focus-visible,summary:focus-visible,.check input:focus-visible{outline:2px solid var(--clay);outline-offset:3px;border-radius:6px}
 input:focus-visible,textarea:focus-visible,select:focus-visible{border-bottom-width:2px}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.ring{animation:none}*{transition:none!important}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.anillo{animation:none}*{transition:none!important}}
 
 /* Páginas de cada servicio */
 .migas{font-size:14px;color:var(--muted);padding-top:10px}

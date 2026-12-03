@@ -43,9 +43,8 @@ VALENCIA = {
 'en Benicarló.': 'a Benicarló.',
 'Casas, oficinas, pisos turísticos, comunidades, piscinas y mucho más: una empresa familiar que responde rápido y deja el trabajo bien&nbsp;hecho.':
   'Cases, oficines, pisos turístics, comunitats, piscines i molt més: una empresa familiar que respon ràpid i deixa la faena ben&nbsp;feta.',
+'EMPRESA FAMILIAR · DESDE 2022 ·': 'EMPRESA FAMILIAR · DES DE 2022 ·',
 'Ver servicios': 'Veure els serveis',
-'LIMPIEZAS EN BENICARLÓ ·': 'NETEGES A BENICARLÓ ·',
-'PERSONAS': 'PERSONES',
 'Rápidos y eficaces': 'Ràpids i eficaços',
 'también cuando es urgente': 'també quan és urgent',
 'Benicarló y alrededores': 'Benicarló i rodalia',

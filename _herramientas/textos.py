@@ -60,9 +60,8 @@ TEXTOS = {
 'Casas, oficinas, pisos turísticos, comunidades, piscinas y mucho más: una empresa familiar que responde rápido y deja el trabajo bien&nbsp;hecho.':
   ('Homes, offices, holiday rentals, residential communities, swimming pools and much more: a family business that responds quickly and gets the job done&nbsp;right.',
    'Maisons, bureaux, locations saisonnières, copropriétés, piscines et bien plus : une entreprise familiale qui répond vite et fait du travail&nbsp;soigné.'),
+'EMPRESA FAMILIAR · DESDE 2022 ·': ('FAMILY BUSINESS · SINCE 2022 ·', 'ENTREPRISE FAMILIALE · DEPUIS 2022 ·'),
 'Ver servicios': ('See services', 'Voir les services'),
-'LIMPIEZAS EN BENICARLÓ ·': ('CLEANING IN BENICARLÓ ·', 'NETTOYAGE À BENICARLÓ ·'),
-'PERSONAS': ('PEOPLE', 'PERSONNES'),
 'Rápidos y eficaces': ('Fast and efficient', 'Rapides et efficaces'),
 'también cuando es urgente': ('even when it’s urgent', 'même en cas d’urgence'),
 'Benicarló y alrededores': ('Benicarló and surroundings', 'Benicarló et alentours'),
