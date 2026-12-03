@@ -24,7 +24,7 @@ def textos(html):
     vistos = []
     def ver(t):
         t = t.strip()
-        if LETRAS.search(t) and t not in vistos:
+        if LETRAS.search(re.sub(r'&\w+;', '', t)) and t not in vistos:
             vistos.append(t)
     for tok in TOKEN.split(html):
         if not tok or tok.startswith(('<!--', '<script', '<style', '<!')):

@@ -54,7 +54,7 @@ def relativa(destino, desde, carpeta):
 
 def traduce(texto, idioma):
     t = texto.strip()
-    if not LETRAS.search(t):
+    if not LETRAS.search(re.sub(r'&\w+;', '', t)):  # «.&nbsp;*» no es texto
         return texto
     if t not in TEXTOS:
         faltan.add(t)
