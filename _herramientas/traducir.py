@@ -127,8 +127,7 @@ FLECHA = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></
 
 
 def selector(pagina, idioma_actual):
-    """Selector de idioma: en el ordenador, un botón con el idioma actual que despliega la lista;
-    en el móvil, la lista se ve siempre dentro del menú, solo con los códigos."""
+    """Selector de idioma: un botón en la cabecera con el idioma actual que despliega la lista."""
     destino = version(pagina, idioma_actual)
     enlaces = ''.join(
         f'<a href="{relativa(version(pagina, i), destino, True)}" hreflang="{HREFLANG[i]}" lang="{LANG[i]}"'
@@ -155,7 +154,7 @@ def prepara_castellano(pagina):
     if SEL.search(html):
         html = SEL.sub(lambda m: selector(pagina, 'es'), html)
     else:
-        html = html.replace('<div class="menu-cta">', selector(pagina, 'es') + '<div class="menu-cta">', 1)
+        html = html.replace('<div class="acciones">', '<div class="acciones">' + selector(pagina, 'es'), 1)
     if ALT.search(html):
         html = ALT.sub(lambda m: alternativas(pagina), html)
     else:
