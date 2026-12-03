@@ -38,6 +38,8 @@ TEXTOS = {
 'Cómo llegar →': ('Get directions →', 'Itinéraire →'),
 'Cómo llegar': ('Get directions', 'Itinéraire'),
 'multiserviciosbenfet@gmail.com': IGUAL,
+'multiserviciosbenfet@': IGUAL,  # el correo se parte tras la @ en móviles estrechos
+'gmail.com': IGUAL,
 'WhatsApp': IGUAL,
 '© 2026 Multiservicios Ben - Fet, S.L.': IGUAL,
 'Legal': ('Legal', 'Mentions'),

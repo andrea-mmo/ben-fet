@@ -205,6 +205,7 @@ body.menu-abierto .wa,body.sheet-abierto .wa{opacity:0;pointer-events:none}
   .head{gap:14px;margin-bottom:36px}
   .cifras{grid-template-columns:1fr 1fr;gap:28px 24px}
   .zona,.contacto{gap:36px}
+  .contacto{grid-template-columns:minmax(0,1fr)}
 }
 @media(max-width:560px){.pie-marca{flex-direction:column;align-items:flex-start;gap:16px}.pie-marca p{padding-left:0;border-left:0}.pie-top .cta{width:100%;flex-direction:column}.pie-top .btn{text-align:center}.logo small,.largo{display:none}.corto{display:inline}header .btn{padding:11px 18px;font-size:15px}}
 
@@ -299,6 +300,7 @@ input:focus-visible,textarea:focus-visible,select:focus-visible{border-bottom-wi
 .canales{display:grid;gap:14px;margin-top:30px}
 .canales li{display:flex;gap:16px;align-items:center;background:var(--cream);border:1px solid var(--line);border-radius:16px;padding:14px 18px}
 .canales .bola{width:46px;height:46px;border-radius:50%;background:var(--forest);color:var(--cream);display:grid;place-items:center;flex:none}
+.canales li>span{min-width:0}
 .canales small{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:600}
 .canales a{font-weight:600;font-size:17px;color:var(--ink)}
 .canales a:hover{color:var(--leaf-text)}
@@ -498,6 +500,12 @@ body.sheet-abierto .menu-fondo{z-index:65}
   .tile:after,.tile[data-servicio]:after{content:"";position:static;margin:0;padding:0;align-self:center;flex:none;width:28px;height:28px;border:0;border-radius:50%;background-position:center;background-color:var(--forest);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 6l6 6-6 6'/%3E%3C/svg%3E");background-size:14px}
   .tile:hover:after{background-position:center}
   .tile:active{background:var(--paper)}
+  /* La frase de cada servicio también se ve en el móvil, debajo del nombre */
+  .tile,.tile:hover{display:grid;grid-template-columns:36px minmax(0,1fr) 28px;column-gap:12px;row-gap:2px;padding:12px 14px}
+  .tile .ico{grid-row:1/3}
+  .tile h3{grid-column:2;align-self:end}
+  .tile p{display:block;grid-column:2;align-self:start;font-size:13.5px;line-height:1.4}
+  .tile:after,.tile[data-servicio]:after{grid-column:3;grid-row:1/3}
 }
 
 
